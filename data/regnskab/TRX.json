@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T00:15:20.812Z",
+  "updated_at": "2026-12-01T07:11:41.942Z",
   "source": "Yahoo Finance",
   "symbol": "TRX",
   "summary": "TRX Gold Corporation engages in the exploration, development, and production of mineral property in Tanzania. Its flagship project is the Buckreef Gold Project in Tanzania. The company was formerly known as Tanzanian Gold Corporation and changed its name to TRX Gold Corporation in May 2022. The company was incorporated in 1990 and is based in Oakville, Canada.",
@@ -8,8 +8,8 @@
   "employees": 336,
   "ceo": "Mr. Stephen  Mullowney B.B.A., C.A., C.F.A., CPA",
   "next_earnings": "2026-11-30",
-  "earnings_estimated": true,
-  "earnings_call": null,
+  "earnings_estimated": false,
+  "earnings_call": "2026-12-01",
   "eps_estimate": 0.02,
   "analysts": {
     "strong_buy": 0,
@@ -23,13 +23,59 @@
   "target_high": 2.5,
   "target_low": 2.25,
   "target_analysts": 4,
-  "statements": null,
-  "quarterly": [],
+  "statements": [
+    {
+      "year": "2023",
+      "revenue": 52159270,
+      "net": null,
+      "margin": null
+    },
+    {
+      "year": "2024",
+      "revenue": 57663180,
+      "net": null,
+      "margin": null
+    },
+    {
+      "year": "2025",
+      "revenue": 80548740,
+      "net": 960500,
+      "margin": 1.2
+    },
+    {
+      "year": "2026",
+      "revenue": 182947870,
+      "net": -21839990,
+      "margin": -11.9
+    }
+  ],
+  "quarterly": [
+    {
+      "q": "4Q2025",
+      "revenue": 34848580,
+      "earnings": 0
+    },
+    {
+      "q": "1Q2026",
+      "revenue": 46883750,
+      "earnings": 0
+    },
+    {
+      "q": "2Q2026",
+      "revenue": 46144210,
+      "earnings": 0
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 51818160,
+      "earnings": 0
+    }
+  ],
   "growth": {
-    "q0": -0.0715,
-    "q1": -0.2565,
-    "y0": -1.8734,
-    "y1": 6
+    "q0": -0.2565,
+    "q1": -0.4695,
+    "y0": -0.2163,
+    "y1": null
   },
   "ratings": [
     {
@@ -187,12 +233,6 @@
   "inst_count": 92,
   "eps_history": [
     {
-      "quarter": "2025-08-31",
-      "estimate": 0.01667,
-      "actual": 0.02154,
-      "surprise_pct": 29.21
-    },
-    {
       "quarter": "2025-11-30",
       "estimate": 0.02,
       "actual": 0.0269,
@@ -209,6 +249,12 @@
       "estimate": 0.03667,
       "actual": 0.0295,
       "surprise_pct": -19.55
+    },
+    {
+      "quarter": "2026-08-31",
+      "estimate": 0.02,
+      "actual": 0.0335,
+      "surprise_pct": 67.5
     }
   ],
   "insiders": [
