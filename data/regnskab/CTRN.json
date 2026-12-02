@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:11:40.776Z",
+  "updated_at": "2026-12-02T14:10:36.113Z",
   "source": "Yahoo Finance",
   "symbol": "CTRN",
   "summary": "Citi Trends, Inc. operates as a value retailer of apparel, accessories, and home trends. The company offers apparel for juniors, missy, and plus size, including trend right sportswear, outerwear, sleepwear, lingerie, and scrubs for women; basics, fashion, and trends for boys up to size 20 and girls up to size 16, as well as sizes for newborns, infants, and toddlers; children's uniforms, accessories, and sleepwear; and apparel for men and big men, such as trend right sportswear and outerwear. It also provides fashionable handbags, luggage, hats, belts, sunglasses, jewelry, and watches for men and women; and underwear and socks for the entire family, as well as beauty and fragrance offerings for women and men. In addition, the company offers home goods for the bedroom, bathroom, kitchen, and decorative accessories; eclectic composition of wants and needs comprising books, food, tech products, team sports products, toys, health and beauty products, and seasonal items. Further, it provides casual and dress footwear in sizes for men, women, and children. The company was formerly known as Allied Fashion, Inc. and changed its name to Citi Trends, Inc. in 2001. Citi Trends, Inc. was founded in 1946 and is headquartered in Savannah, Georgia.",
@@ -7,10 +7,10 @@
   "website": "https://cititrends.com",
   "employees": 2500,
   "ceo": "Mr. Kenneth Duane Seipel",
-  "next_earnings": "2026-12-01",
-  "earnings_estimated": false,
+  "next_earnings": "2027-03-16",
+  "earnings_estimated": true,
   "earnings_call": null,
-  "eps_estimate": -0.335,
+  "eps_estimate": 1.11,
   "analysts": {
     "strong_buy": 0,
     "buy": 2,
@@ -19,9 +19,9 @@
     "strong_sell": 0,
     "total": 2
   },
-  "target_mean": 91,
+  "target_mean": 85.5,
   "target_high": 101,
-  "target_low": 81,
+  "target_low": 70,
   "target_analysts": 2,
   "statements": [
     {
@@ -51,11 +51,6 @@
   ],
   "quarterly": [
     {
-      "q": "3Q2025",
-      "revenue": 197091000,
-      "earnings": -6894000
-    },
-    {
       "q": "4Q2025",
       "revenue": 230393000,
       "earnings": 7412000
@@ -69,13 +64,18 @@
       "q": "2Q2026",
       "revenue": 211632000,
       "earnings": -931000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 212647000,
+      "earnings": -6354000
     }
   ],
   "growth": {
-    "q0": 0.6196,
-    "q1": 0.3233,
-    "y0": 3.9180999,
-    "y1": 0.45340002
+    "q0": 0.2999,
+    "q1": -0.0692,
+    "y0": 3.4492998,
+    "y1": 0.5123
   },
   "ratings": [
     {
@@ -193,6 +193,13 @@
       "date": "2026-09-30"
     },
     {
+      "name": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
+      "kind": "fond",
+      "pct": 2.96,
+      "shares": 247053,
+      "date": "2026-09-30"
+    },
+    {
       "name": "Royce & Associates LP",
       "kind": "institution",
       "pct": 2.88,
@@ -212,13 +219,6 @@
       "pct": 2.66,
       "shares": 221424,
       "date": "2026-09-30"
-    },
-    {
-      "name": "Qube Research & Technologies Ltd",
-      "kind": "institution",
-      "pct": 2.65,
-      "shares": 220900,
-      "date": "2026-09-30"
     }
   ],
   "insider_net": {
@@ -227,14 +227,14 @@
     "sells": 5,
     "bought": 12908,
     "sold": 1510626,
-    "net_pct": -65.7
+    "net_pct": -65.5
   },
   "extras": {
     "beta": 1.871,
-    "enterprise_value": 514992032,
-    "ev_ebitda": 20.391,
-    "ev_revenue": 0.592,
-    "float_shares": 5412582,
+    "enterprise_value": 510047360,
+    "ev_ebitda": 18.669,
+    "ev_revenue": 0.576,
+    "float_shares": 5463197,
     "short_shares": 1207627,
     "short_pct_float": 24.34,
     "short_ratio": 5.24,
@@ -244,14 +244,8 @@
   "ex_dividend": "2020-03-02",
   "dividend_date": null,
   "payout_ratio": 0,
-  "inst_count": 200,
+  "inst_count": 202,
   "eps_history": [
-    {
-      "quarter": "2025-10-31",
-      "estimate": -0.79,
-      "actual": -0.8806,
-      "surprise_pct": -11.47
-    },
     {
       "quarter": "2026-01-31",
       "estimate": 0.775,
@@ -269,6 +263,12 @@
       "estimate": -0.32,
       "actual": 0.04399,
       "surprise_pct": 113.75
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": -0.335,
+      "actual": -0.5191,
+      "surprise_pct": -54.96
     }
   ],
   "insiders": [

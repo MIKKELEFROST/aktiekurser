@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:11:40.657Z",
+  "updated_at": "2026-12-02T14:10:35.861Z",
   "source": "Yahoo Finance",
   "symbol": "CANG",
   "summary": "Cango Inc. operates bitcoin mining business with mining operations across North America, the Middle East, South America, and East Africa. It also operates an online international used car export business through AutoCango.com. Cango Inc. was founded in 2010 and is headquartered in Dallas, Texas.",
@@ -7,10 +7,10 @@
   "website": "https://ir.cangoonline.com",
   "employees": 96,
   "ceo": "Mr. Peng  Yu",
-  "next_earnings": "2026-11-30",
-  "earnings_estimated": false,
+  "next_earnings": "2027-03-15",
+  "earnings_estimated": true,
   "earnings_call": "2026-12-01",
-  "eps_estimate": -0.35,
+  "eps_estimate": -0.24,
   "analysts": {
     "strong_buy": 0,
     "buy": 3,
@@ -51,16 +51,6 @@
   ],
   "quarterly": [
     {
-      "q": "2Q2025",
-      "revenue": 1001766870,
-      "earnings": -2116011660
-    },
-    {
-      "q": "3Q2025",
-      "revenue": 1588578950,
-      "earnings": 263919150
-    },
-    {
       "q": "4Q2025",
       "revenue": 1237417220,
       "earnings": -2011450640
@@ -69,11 +59,21 @@
       "q": "1Q2026",
       "revenue": 690536460,
       "earnings": -1767301360
+    },
+    {
+      "q": "2Q2026",
+      "revenue": 341449900,
+      "earnings": -548894680
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 180461510,
+      "earnings": 8561330
     }
   ],
   "growth": {
-    "q0": null,
-    "q1": 0.9582,
+    "q0": 0.9582,
+    "q1": 0.9757,
     "y0": -1.0341,
     "y1": 0.808
   },
@@ -151,6 +151,13 @@
       "date": "2026-09-30"
     },
     {
+      "name": "Valkyrie ETF Trust II-Valkyrie Bitcoin Miners ETF",
+      "kind": "fond",
+      "pct": 0.05,
+      "shares": 178746,
+      "date": "2026-09-30"
+    },
+    {
       "name": "UBS Group AG",
       "kind": "institution",
       "pct": 0.03,
@@ -177,13 +184,6 @@
       "pct": 0.01,
       "shares": 46493,
       "date": "2026-09-30"
-    },
-    {
-      "name": "Citadel Advisors Llc",
-      "kind": "institution",
-      "pct": 0.01,
-      "shares": 37934,
-      "date": "2026-09-30"
     }
   ],
   "insider_net": {
@@ -196,9 +196,9 @@
   },
   "extras": {
     "beta": null,
-    "enterprise_value": 100500528,
-    "ev_ebitda": 1.425,
-    "ev_revenue": 0.18,
+    "enterprise_value": 102961840,
+    "ev_ebitda": 1.46,
+    "ev_revenue": 0.185,
     "float_shares": 16563440,
     "short_shares": 1711460,
     "short_pct_float": 15.27,
@@ -228,6 +228,12 @@
       "estimate": -0.9,
       "actual": -0.7368,
       "surprise_pct": 18.13
+    },
+    {
+      "quarter": "2026-09-30",
+      "estimate": -0.35,
+      "actual": -0.3408,
+      "surprise_pct": 2.63
     }
   ],
   "insiders": [],

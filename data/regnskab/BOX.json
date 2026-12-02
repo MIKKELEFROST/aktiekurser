@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:11:40.614Z",
+  "updated_at": "2026-12-02T14:10:35.781Z",
   "source": "Yahoo Finance",
   "symbol": "BOX",
   "summary": "Box, Inc. provides a cloud content management platform that enables organizations of various sizes to manage cloud content from anywhere and on any device in Poland, Australia, Canada, the European Union, France, Israel, Japan, Singapore, Switzerland, the United Kingdom, and the United States. The company's Software-as-a-Service platform enables users to work with their content as they need from secure external collaboration, workspaces to e-signature processes, and content workflows improving employee productivity and accelerating business processes. It offers web, mobile, and desktop applications of its solutions on a platform, as well as the ability to develop custom applications. The company has a partnership with OpenAI to reimagine AI- and content-powered enterprise work that allows users to securely browse, access, and work with Box content directly in ChatGPT. The company has a partnership with NVIDIA Corporation that enables organizations to securely execute AI-powered workflows at scale. The company was formerly known as Box.net, Inc. and changed its name to Box, Inc. in November 2011. Box, Inc. was incorporated in 2005 and is headquartered in Redwood City, California.",
@@ -7,10 +7,10 @@
   "website": "https://www.box.com",
   "employees": 2912,
   "ceo": "Mr. Aaron  Levie",
-  "next_earnings": "2026-12-01",
-  "earnings_estimated": false,
+  "next_earnings": "2027-03-02",
+  "earnings_estimated": true,
   "earnings_call": "2026-12-01",
-  "eps_estimate": 0.39064,
+  "eps_estimate": 0.38,
   "analysts": {
     "strong_buy": 1,
     "buy": 4,
@@ -51,11 +51,6 @@
   ],
   "quarterly": [
     {
-      "q": "3Q2025",
-      "revenue": 301107000,
-      "earnings": 6895000
-    },
-    {
       "q": "4Q2025",
       "revenue": 305875000,
       "earnings": 68490000
@@ -69,11 +64,16 @@
       "q": "2Q2026",
       "revenue": 321147000,
       "earnings": 13134000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 333049000,
+      "earnings": 23154000
     }
   ],
   "growth": {
-    "q0": 0.2601,
-    "q1": -0.2218,
+    "q0": -0.2245,
+    "q1": 0.061300002,
     "y0": 0.0694,
     "y1": 0.1288
   },
@@ -210,8 +210,8 @@
       "name": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
       "kind": "fond",
       "pct": 3.05,
-      "shares": 4184009,
-      "date": "2026-06-30"
+      "shares": 4186106,
+      "date": "2026-09-30"
     },
     {
       "name": "Citadel Advisors Llc",
@@ -227,13 +227,13 @@
     "sells": 17,
     "bought": 81018,
     "sold": 162891,
-    "net_pct": -1.8
+    "net_pct": -1.7
   },
   "extras": {
     "beta": 0.637,
-    "enterprise_value": 6667214336,
-    "ev_ebitda": 50.579,
-    "ev_revenue": 5.403,
+    "enterprise_value": 6874387456,
+    "ev_ebitda": 52.15,
+    "ev_revenue": 5.571,
     "float_shares": 132420698,
     "short_shares": 17884907,
     "short_pct_float": 16.36,
@@ -246,12 +246,6 @@
   "payout_ratio": 0,
   "inst_count": 564,
   "eps_history": [
-    {
-      "quarter": "2025-10-31",
-      "estimate": 0.31379,
-      "actual": 0.31,
-      "surprise_pct": -1.21
-    },
     {
       "quarter": "2026-01-31",
       "estimate": 0.33582,
@@ -269,9 +263,24 @@
       "estimate": 0.39811,
       "actual": 0.4,
       "surprise_pct": 0.47
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": 0.39064,
+      "actual": 0.44,
+      "surprise_pct": 12.64
     }
   ],
   "insiders": [
+    {
+      "name": "LEVIE AARON",
+      "role": "Chief Executive Officer",
+      "kind": "other",
+      "text": null,
+      "value": null,
+      "shares": 200000,
+      "date": "2026-11-25"
+    },
     {
       "name": "SMITH DYLAN C",
       "role": "Chief Financial Officer",
@@ -352,15 +361,6 @@
       "value": 175778,
       "shares": 5834,
       "date": "2026-07-21"
-    },
-    {
-      "name": "SMITH DYLAN C",
-      "role": "Chief Financial Officer",
-      "kind": "sell",
-      "text": "Sale at price 29.05 per share.",
-      "value": 493901,
-      "shares": 17000,
-      "date": "2026-07-10"
     }
   ],
   "dividends": [],

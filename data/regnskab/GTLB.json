@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:11:41.060Z",
+  "updated_at": "2026-12-02T14:10:36.785Z",
   "source": "Yahoo Finance",
   "symbol": "GTLB",
   "summary": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent orchestration platform for DevSecOps, which is a single application offering the entire software development lifecycle, including software, project plans, code, security scans, compliance checks, and deployment configurations. It also offers the GitLab Duo Agent Platform, which enables intelligent orchestration of teams and AI agents to execute tasks autonomously across planning, development, security, and deployment. This platform combines conversational AI assistance, purpose-built agents for specialized tasks, workflow automation, and enterprise controls. In addition, it offers related training and professional services. The company was formerly known as GitLab B.V. and changed its name to GitLab Inc. in July 2015. GitLab Inc. was founded in 2011 and is based in San Francisco, California.",
@@ -7,22 +7,22 @@
   "website": "https://about.gitlab.com",
   "employees": 2580,
   "ceo": "Mr. William  Staples",
-  "next_earnings": "2026-12-01",
-  "earnings_estimated": false,
+  "next_earnings": "2027-03-02",
+  "earnings_estimated": true,
   "earnings_call": "2026-12-01",
-  "eps_estimate": 0.19976,
+  "eps_estimate": 0.19352,
   "analysts": {
     "strong_buy": 1,
     "buy": 8,
-    "hold": 18,
+    "hold": 17,
     "sell": 0,
     "strong_sell": 1,
-    "total": 28
+    "total": 27
   },
-  "target_mean": 56.08333,
-  "target_high": 70,
+  "target_mean": 57.95652,
+  "target_high": 75,
   "target_low": 45,
-  "target_analysts": 24,
+  "target_analysts": 23,
   "statements": [
     {
       "year": "2023",
@@ -51,11 +51,6 @@
   ],
   "quarterly": [
     {
-      "q": "3Q2025",
-      "revenue": 244353000,
-      "earnings": -8276000
-    },
-    {
       "q": "4Q2025",
       "revenue": 260402000,
       "earnings": -2597000
@@ -69,13 +64,18 @@
       "q": "2Q2026",
       "revenue": 286254000,
       "earnings": -36844000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 293608000,
+      "earnings": -19496000
     }
   ],
   "growth": {
-    "q0": -0.201,
-    "q1": -0.353,
-    "y0": -0.09770001,
-    "y1": 0.19870001
+    "q0": -0.3549,
+    "q1": -0.056900002,
+    "y0": -0.0582,
+    "y1": 0.1382
   },
   "ratings": [
     {
@@ -202,9 +202,9 @@
     {
       "name": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
       "kind": "fond",
-      "pct": 2.74,
-      "shares": 4532803,
-      "date": "2026-06-30"
+      "pct": 2.75,
+      "shares": 4554948,
+      "date": "2026-09-30"
     },
     {
       "name": "Disciplined Growth Investors, Inc.",
@@ -216,9 +216,9 @@
     {
       "name": "VANGUARD INDEX FUNDS-Vanguard Small-Cap Index Fund",
       "kind": "fond",
-      "pct": 1.98,
-      "shares": 3272283,
-      "date": "2026-06-30"
+      "pct": 1.94,
+      "shares": 3208599,
+      "date": "2026-09-30"
     }
   ],
   "insider_net": {
@@ -227,13 +227,13 @@
     "sells": 6,
     "bought": 392097,
     "sold": 2525440,
-    "net_pct": -11.6
+    "net_pct": -11.7
   },
   "extras": {
     "beta": 0.943,
-    "enterprise_value": 6489224192,
-    "ev_ebitda": -109.233,
-    "ev_revenue": 6.15,
+    "enterprise_value": 6714134016,
+    "ev_ebitda": -113.019,
+    "ev_revenue": 6.363,
     "float_shares": 140013972,
     "short_shares": 14213230,
     "short_pct_float": 8.64,
@@ -246,12 +246,6 @@
   "payout_ratio": 0,
   "inst_count": 616,
   "eps_history": [
-    {
-      "quarter": "2025-10-31",
-      "estimate": 0.20158,
-      "actual": 0.25,
-      "surprise_pct": 24.02
-    },
     {
       "quarter": "2026-01-31",
       "estimate": 0.2308,
@@ -269,6 +263,12 @@
       "estimate": 0.17964,
       "actual": 0.24,
       "surprise_pct": 33.6
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": 0.19976,
+      "actual": 0.24,
+      "surprise_pct": 20.14
     }
   ],
   "insiders": [
@@ -300,21 +300,21 @@
       "date": "2026-09-30"
     },
     {
-      "name": "PADISETTY SIVAPRASAD",
-      "role": "Chief Technology Officer",
-      "kind": "sell",
-      "text": "Sale at price 44.83 - 46.32 per share.",
-      "value": 2376546,
-      "shares": 51915,
-      "date": "2026-09-28"
-    },
-    {
       "name": "SIJBRANDIJ SYTSE",
       "role": "Director",
       "kind": "sell",
       "text": "Sale at price 44.83 - 49.12 per share.",
       "value": 101089788,
       "shares": 2116200,
+      "date": "2026-09-28"
+    },
+    {
+      "name": "PADISETTY SIVAPRASAD",
+      "role": "Chief Technology Officer",
+      "kind": "sell",
+      "text": "Sale at price 44.83 - 46.32 per share.",
+      "value": 2376546,
+      "shares": 51915,
       "date": "2026-09-28"
     },
     {

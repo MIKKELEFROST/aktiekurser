@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:11:40.902Z",
+  "updated_at": "2026-12-02T14:10:36.414Z",
   "source": "Yahoo Finance",
   "symbol": "EPRT",
   "summary": "Essential Properties Realty Trust, Inc. is an internally managed REIT that acquires, owns and manages primarily single-tenant properties that are net leased on a long-term basis to companies operating service-oriented or experience-based businesses. As of September 30, 2025, the Company's portfolio consisted of 2,266 freestanding net lease properties with a weighted average lease term of 14.4 years and a weighted average rent coverage ratio of 3.6x. In addition, as of September 30, 2025, the Company's portfolio was 99.8% leased to tenants operating 645 different concepts across 48 states. The company was founded in 2016 and is headquartered in Princeton, New Jersey.",
@@ -193,13 +193,6 @@
       "date": "2026-09-30"
     },
     {
-      "name": "COHEN & STEERS REAL ESTATE SECURITIES Fd. INC-Cohen & Steers Real Esta",
-      "kind": "fond",
-      "pct": 3.8,
-      "shares": 8361160,
-      "date": "2026-06-30"
-    },
-    {
       "name": "VANGUARD SPECIALIZED FUNDS-Vanguard Real Estate Index Fund",
       "kind": "fond",
       "pct": 3.63,
@@ -207,11 +200,18 @@
       "date": "2026-07-31"
     },
     {
+      "name": "COHEN & STEERS REAL ESTATE SECURITIES Fd. INC-Cohen & Steers Real Esta",
+      "kind": "fond",
+      "pct": 3.44,
+      "shares": 7570914,
+      "date": "2026-09-30"
+    },
+    {
       "name": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
       "kind": "fond",
-      "pct": 3.12,
-      "shares": 6863921,
-      "date": "2026-06-30"
+      "pct": 3.13,
+      "shares": 6892565,
+      "date": "2026-09-30"
     },
     {
       "name": "Geode Capital Management, LLC",
@@ -224,16 +224,16 @@
   "insider_net": {
     "period": "6m",
     "buys": 5,
-    "sells": 1,
+    "sells": 2,
     "bought": 5112,
-    "sold": 22000,
-    "net_pct": -1.2
+    "sold": 32000,
+    "net_pct": -2
   },
   "extras": {
     "beta": 0.815,
-    "enterprise_value": 9413497856,
-    "ev_ebitda": 16.144,
-    "ev_revenue": 14.726,
+    "enterprise_value": 9316576256,
+    "ev_ebitda": 15.978,
+    "ev_revenue": 14.575,
     "float_shares": 219250889,
     "short_shares": 14550096,
     "short_pct_float": 9.14,
@@ -244,7 +244,7 @@
   "ex_dividend": "2026-09-30",
   "dividend_date": null,
   "payout_ratio": 1.0161,
-  "inst_count": 534,
+  "inst_count": 536,
   "eps_history": [
     {
       "quarter": "2025-12-31",
@@ -272,6 +272,15 @@
     }
   ],
   "insiders": [
+    {
+      "name": "ESTES SCOTT A",
+      "role": "Director",
+      "kind": "sell",
+      "text": "Sale at price 29.32 per share.",
+      "value": 293200,
+      "shares": 10000,
+      "date": "2026-11-30"
+    },
     {
       "name": "MAVOIDES PETER M",
       "role": "Chief Executive Officer",
@@ -352,15 +361,6 @@
       "value": 0,
       "shares": 265918,
       "date": "2026-04-27"
-    },
-    {
-      "name": "MAVOIDES PETER M",
-      "role": "Chief Executive Officer",
-      "kind": "other",
-      "text": "Stock Award(Grant) at price 0.00 per share.",
-      "value": 0,
-      "shares": 1950,
-      "date": "2026-04-14"
     }
   ],
   "dividends": [

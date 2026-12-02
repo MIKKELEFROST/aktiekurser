@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:11:40.751Z",
+  "updated_at": "2026-12-02T14:10:36.061Z",
   "source": "Yahoo Finance",
   "symbol": "CPRT",
   "summary": "Copart, Inc. provides online auctions and vehicle remarketing services in the United States, the United Kingdom, Germany, Brazil, Canada, the United Arab Emirates, Spain, Finland, Oman, the Republic of Ireland, and Bahrain. The company provides a range of services to process and sell vehicles over the internet through its virtual bidding third generation internet auction-style sales technology. It offers services, such as online seller access; salvage estimation; estimating; end-of-life vehicle processing; transportation; vehicle inspection stations; on-demand reporting; title processing and express; loan payoff; flexible vehicle processing programs; buy it now and make an offer; sales process; and dealer services. In addition, the company provides IntelliSeller, an automated tool that leverages its vehicle and sales data to assist its sellers in making vital auction decisions; BluCar to sell vehicles of financial institutions, fleet, and rental car companies; CashForCars.com, CashForCars.ca, CashForCars.de, CashForCars.co.uk, and Cash-for-cars.ie; and national powersport auctions services, which include services through live and online auction platforms to dealers, financial institutions, and original equipment manufacturers. Further, it offers wholesale construction, agriculture, and fleet remarketing services through no-reserve online auctions under Purple Wave brand name; Copart Recycling services; and Copart 360, a technology that captures clear 360-degree views of interiors and exteriors of cars, trucks, and vans. The company sells the vehicles to licensed vehicle dismantlers, rebuilders, repair licenses, used vehicle dealers, and exporters, as well as to the public. Copart, Inc. was incorporated in 1982 and is headquartered in Dallas, Texas.",
@@ -7,10 +7,10 @@
   "website": "https://www.copart.com",
   "employees": 21000,
   "ceo": "Mr. A. Jayson Adair",
-  "next_earnings": "2026-12-01",
-  "earnings_estimated": false,
+  "next_earnings": "2027-02-18",
+  "earnings_estimated": true,
   "earnings_call": "2026-12-01",
-  "eps_estimate": 0.39245,
+  "eps_estimate": 0.35237,
   "analysts": {
     "strong_buy": 4,
     "buy": 3,
@@ -19,7 +19,7 @@
     "strong_sell": 1,
     "total": 13
   },
-  "target_mean": 38.72727,
+  "target_mean": 38.36364,
   "target_high": 55,
   "target_low": 25,
   "target_analysts": 11,
@@ -51,11 +51,6 @@
   ],
   "quarterly": [
     {
-      "q": "3Q2025",
-      "revenue": 1155030000,
-      "earnings": 403714000
-    },
-    {
       "q": "4Q2025",
       "revenue": 1121674000,
       "earnings": 350732000
@@ -69,13 +64,18 @@
       "q": "2Q2026",
       "revenue": 1152439000,
       "earnings": 327423000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 1210944000,
+      "earnings": 326992000
     }
   ],
   "growth": {
-    "q0": -0.0428,
-    "q1": 0.01,
-    "y0": 0.0342,
-    "y1": 0.0998
+    "q0": -0.0212,
+    "q1": 0.0004,
+    "y0": 0.0126,
+    "y1": 0.1149
   },
   "ratings": [
     {
@@ -186,13 +186,6 @@
       "date": "2026-09-30"
     },
     {
-      "name": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
-      "kind": "fond",
-      "pct": 2.97,
-      "shares": 27527711,
-      "date": "2026-06-30"
-    },
-    {
       "name": "Geode Capital Management, LLC",
       "kind": "institution",
       "pct": 2.89,
@@ -200,11 +193,18 @@
       "date": "2026-09-30"
     },
     {
+      "name": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
+      "kind": "fond",
+      "pct": 2.85,
+      "shares": 26447056,
+      "date": "2026-09-30"
+    },
+    {
       "name": "VANGUARD INDEX FUNDS-Vanguard 500 Index Fund",
       "kind": "fond",
-      "pct": 2.48,
-      "shares": 22962864,
-      "date": "2026-06-30"
+      "pct": 2.38,
+      "shares": 22088188,
+      "date": "2026-09-30"
     },
     {
       "name": "Invesco QQQ Trust, Series 1",
@@ -216,9 +216,9 @@
     {
       "name": "VANGUARD INDEX FUNDS-Vanguard Mid-Cap Index Fund",
       "kind": "fond",
-      "pct": 2.03,
-      "shares": 18786028,
-      "date": "2026-06-30"
+      "pct": 1.93,
+      "shares": 17839498,
+      "date": "2026-09-30"
     }
   ],
   "insider_net": {
@@ -231,10 +231,10 @@
   },
   "extras": {
     "beta": 1.002,
-    "enterprise_value": 25211408384,
-    "ev_ebitda": 13.509,
-    "ev_revenue": 5.403,
-    "float_shares": 848778067,
+    "enterprise_value": 25837635584,
+    "ev_ebitda": 14.301,
+    "ev_revenue": 5.472,
+    "float_shares": 846849799,
     "short_shares": 39747205,
     "short_pct_float": 5.34,
     "short_ratio": 3.33,
@@ -244,14 +244,8 @@
   "ex_dividend": null,
   "dividend_date": null,
   "payout_ratio": 0,
-  "inst_count": 1499,
+  "inst_count": 1498,
   "eps_history": [
-    {
-      "quarter": "2025-10-31",
-      "estimate": 0.39013,
-      "actual": 0.41,
-      "surprise_pct": 5.09
-    },
     {
       "quarter": "2026-01-31",
       "estimate": 0.39183,
@@ -269,6 +263,12 @@
       "estimate": 0.38259,
       "actual": 0.35,
       "surprise_pct": -8.52
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": 0.39245,
+      "actual": 0.37,
+      "surprise_pct": -5.72
     }
   ],
   "insiders": [

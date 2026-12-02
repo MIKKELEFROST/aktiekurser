@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:11:41.190Z",
+  "updated_at": "2026-12-02T14:10:37.084Z",
   "source": "Yahoo Finance",
   "symbol": "JACK",
   "summary": "Jack in the Box Inc., together with its subsidiaries, develops, operates, and franchises quick-service restaurants (QSR) in the United States. It operates through Jack in the Box and Del Taco segments. The company engages in the operation of a hamburger chain under the Jack in the Box brand; and a Mexican-American QSR chain under the Del Taco brand. The company was formerly known as Foodmaker, Inc and changed its name to Jack in the Box Inc. in November 1999. Jack in the Box Inc. was founded in 1951 and is headquartered in San Diego, California.",
@@ -10,7 +10,7 @@
   "next_earnings": "2026-12-09",
   "earnings_estimated": false,
   "earnings_call": "2026-12-09",
-  "eps_estimate": 0.43451,
+  "eps_estimate": 0.42772,
   "analysts": {
     "strong_buy": 1,
     "buy": 3,
@@ -19,7 +19,7 @@
     "strong_sell": 0,
     "total": 16
   },
-  "target_mean": 19.75,
+  "target_mean": 19.5,
   "target_high": 36,
   "target_low": 12,
   "target_analysts": 12,
@@ -51,6 +51,11 @@
   ],
   "quarterly": [
     {
+      "q": "2Q2025",
+      "revenue": 332987000,
+      "earnings": 22027000
+    },
+    {
       "q": "3Q2025",
       "revenue": 326193000,
       "earnings": 5796000
@@ -64,18 +69,13 @@
       "q": "1Q2026",
       "revenue": 254264000,
       "earnings": 10245000
-    },
-    {
-      "q": "2Q2026",
-      "revenue": 257657000,
-      "earnings": 20122000
     }
   ],
   "growth": {
-    "q0": 0.4484,
-    "q1": 0.0619,
-    "y0": -0.2902,
-    "y1": -0.0005
+    "q0": 0.4257,
+    "q1": 0.0624,
+    "y0": -0.2916,
+    "y1": 0.0015
   },
   "ratings": [
     {
@@ -211,29 +211,29 @@
       "kind": "fond",
       "pct": 3.06,
       "shares": 587209,
-      "date": "2026-06-30"
+      "date": "2026-09-30"
     },
     {
-      "name": "Goldman Sachs Group Inc",
-      "kind": "institution",
-      "pct": 2.8,
-      "shares": 537263,
+      "name": "PIMCO Equity Series-PIMCO RAE US Small Fund",
+      "kind": "fond",
+      "pct": 2.82,
+      "shares": 541330,
       "date": "2026-09-30"
     }
   ],
   "insider_net": {
     "period": "6m",
-    "buys": 3,
+    "buys": 4,
     "sells": 5,
-    "bought": 9652,
+    "bought": 11412,
     "sold": 29824,
-    "net_pct": -1.1
+    "net_pct": -1
   },
   "extras": {
     "beta": 1.433,
-    "enterprise_value": 2725486336,
-    "ev_ebitda": 12.283,
-    "ev_revenue": 1.909,
+    "enterprise_value": 2719348992,
+    "ev_ebitda": 12.255,
+    "ev_revenue": 1.905,
     "float_shares": 12436261,
     "short_shares": 5401227,
     "short_pct_float": 28.6,
@@ -272,6 +272,15 @@
     }
   ],
   "insiders": [
+    {
+      "name": "MYERS JAMES M",
+      "role": "Director",
+      "kind": "other",
+      "text": "Stock Award(Grant) at price 0.00 per share.",
+      "value": 0,
+      "shares": 1760,
+      "date": "2026-12-01"
+    },
     {
       "name": "KING MARK JAMES",
       "role": "Chief Executive Officer",
@@ -352,15 +361,6 @@
       "value": 68623,
       "shares": 5962,
       "date": "2026-05-28"
-    },
-    {
-      "name": "KING MARK JAMES",
-      "role": "Chief Executive Officer",
-      "kind": "other",
-      "text": "Stock Award(Grant) at price 0.00 per share.",
-      "value": 0,
-      "shares": 186901,
-      "date": "2026-05-12"
     }
   ],
   "dividends": [
