@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:10:35.333Z",
+  "updated_at": "2026-12-03T18:24:06.695Z",
   "source": "Yahoo Finance",
   "symbol": "AEO",
   "summary": "American Eagle Outfitters, Inc. operates as a multi-brand specialty retailer in the United States and internationally. It provides jeans, apparel and accessories, and personal care products for women and men under the American Eagle brand; and intimates, apparel, activewear, and swim collections under the Aerie and OFFLINE by Aerie brands. The company also offers menswear products under the Todd Snyder New York brand; and fashion clothing and accessories under the Unsubscribed brand. It sells its products through its own and licensed retail stores, concession-based shops-within-shops, wholesale markets, and online marketplaces; and digital channels, such as www.ae.com, www.aerie.com, www.toddsnyder.com, and www.unsubscribed.com. American Eagle Outfitters, Inc. was founded in 1977 and is headquartered in Pittsburgh, Pennsylvania.",
@@ -7,10 +7,10 @@
   "website": "https://www.aeo-inc.com",
   "employees": 10000,
   "ceo": "Mr. Jay L. Schottenstein",
-  "next_earnings": "2026-12-02",
-  "earnings_estimated": false,
+  "next_earnings": "2027-03-03",
+  "earnings_estimated": true,
   "earnings_call": null,
-  "eps_estimate": 0.50266,
+  "eps_estimate": 0.85239,
   "analysts": {
     "strong_buy": 0,
     "buy": 1,
@@ -19,7 +19,7 @@
     "strong_sell": 1,
     "total": 14
   },
-  "target_mean": 19.2,
+  "target_mean": 19.3,
   "target_high": 27,
   "target_low": 15,
   "target_analysts": 10,
@@ -51,11 +51,6 @@
   ],
   "quarterly": [
     {
-      "q": "3Q2025",
-      "revenue": 1362701000,
-      "earnings": 91344000
-    },
-    {
       "q": "4Q2025",
       "revenue": 1760834000,
       "earnings": 87905000
@@ -69,13 +64,18 @@
       "q": "2Q2026",
       "revenue": 1380375000,
       "earnings": 134084000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 1431126000,
+      "earnings": 75203000
     }
   ],
   "growth": {
-    "q0": -0.051599998,
-    "q1": -0.0032,
-    "y0": 0.45830002,
-    "y1": -0.120900005
+    "q0": 0.0148,
+    "q1": -0.82699996,
+    "y0": 0.49560001,
+    "y1": -0.14220001
   },
   "ratings": [
     {
@@ -231,9 +231,9 @@
   },
   "extras": {
     "beta": 1.336,
-    "enterprise_value": 5469406208,
-    "ev_ebitda": 9.592,
-    "ev_revenue": 0.951,
+    "enterprise_value": 5293385216,
+    "ev_ebitda": 9.283,
+    "ev_revenue": 0.921,
     "float_shares": 147482087,
     "short_shares": 18048891,
     "short_pct_float": 13.61,
@@ -253,22 +253,16 @@
       "surprise_pct": 23.98
     },
     {
-      "quarter": "2026-01-31",
-      "estimate": 0.716,
-      "actual": 0.5,
-      "surprise_pct": -30.17
-    },
-    {
       "quarter": "2026-04-30",
       "estimate": 0.1075,
       "actual": 0.14,
       "surprise_pct": 30.23
     },
     {
-      "quarter": "2026-07-31",
-      "estimate": 0.22,
-      "actual": 0.79,
-      "surprise_pct": 259.09
+      "quarter": "2026-10-31",
+      "estimate": 0.50286,
+      "actual": 0.44,
+      "surprise_pct": -12.5
     }
   ],
   "insiders": [
@@ -336,6 +330,15 @@
       "date": "2026-07-17"
     },
     {
+      "name": "HENKE BETH M",
+      "role": "Officer",
+      "kind": "other",
+      "text": null,
+      "value": null,
+      "shares": 2079,
+      "date": "2026-07-07"
+    },
+    {
       "name": "SPIEGEL NOEL JOSEPH",
       "role": "Director",
       "kind": "sell",
@@ -351,15 +354,6 @@
       "text": "Sale at price 16.78 per share.",
       "value": 48513,
       "shares": 2892,
-      "date": "2026-07-07"
-    },
-    {
-      "name": "HENKE BETH M",
-      "role": "Officer",
-      "kind": "other",
-      "text": null,
-      "value": null,
-      "shares": 2079,
       "date": "2026-07-07"
     }
   ],

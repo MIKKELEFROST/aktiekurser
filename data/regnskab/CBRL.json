@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:10:35.890Z",
+  "updated_at": "2026-12-03T18:24:07.160Z",
   "source": "Yahoo Finance",
   "symbol": "CBRL",
   "summary": "Cracker Barrel Old Country Store, Inc. engages in the development and operation of the Cracker Barrel Old Country Store concept in the United States. The Cracker Barrel stores consist of restaurants with a gift shop. Its restaurants serve breakfast, lunch, and dinner, as well as dine-in, pick-up, and delivery services. The company gift shops offer various decorative and functional items, such as rocking chairs, seasonal gifts, apparel, toys, food, cookware, and various other gift items, as well as various candies, preserves, and other food items. Cracker Barrel Old Country Store, Inc. was incorporated in 1969 and is headquartered in Lebanon, Tennessee.",
@@ -7,8 +7,8 @@
   "website": "https://www.crackerbarrel.com",
   "employees": 74500,
   "ceo": "Mr. David J. Deno",
-  "next_earnings": "2026-12-02",
-  "earnings_estimated": false,
+  "next_earnings": "2027-03-03",
+  "earnings_estimated": true,
   "earnings_call": "2026-12-02",
   "eps_estimate": -0.03396,
   "analysts": {
@@ -19,9 +19,9 @@
     "strong_sell": 1,
     "total": 9
   },
-  "target_mean": 54.14286,
-  "target_high": 75,
-  "target_low": 46,
+  "target_mean": 66,
+  "target_high": 85,
+  "target_low": 52,
   "target_analysts": 7,
   "statements": [
     {
@@ -51,11 +51,6 @@
   ],
   "quarterly": [
     {
-      "q": "3Q2025",
-      "revenue": 797188000,
-      "earnings": -24622000
-    },
-    {
       "q": "4Q2025",
       "revenue": 874817000,
       "earnings": 1282000
@@ -69,13 +64,18 @@
       "q": "2Q2026",
       "revenue": 849342000,
       "earnings": 12204000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 826974000,
+      "earnings": 12053000
     }
   ],
   "growth": {
     "q0": 0.9541,
-    "q1": 2.6273,
-    "y0": 1.5991,
-    "y1": 0.1007
+    "q1": 2.6831,
+    "y0": 2.4721,
+    "y1": -0.0477
   },
   "ratings": [
     {
@@ -230,28 +230,22 @@
     "net_pct": 73.9
   },
   "extras": {
-    "beta": 1.198,
-    "enterprise_value": 2713953280,
-    "ev_ebitda": 22.339,
-    "ev_revenue": 0.818,
-    "float_shares": 20537189,
+    "beta": 1.156,
+    "enterprise_value": 2669712896,
+    "ev_ebitda": 16.263,
+    "ev_revenue": 0.797,
+    "float_shares": 20609061,
     "short_shares": 5418246,
-    "short_pct_float": 28.64,
+    "short_pct_float": 28.53,
     "short_ratio": 6.6,
     "last_split": "3:2",
     "last_split_date": "1993-03-22"
   },
   "ex_dividend": "2026-10-16",
   "dividend_date": null,
-  "payout_ratio": 0.7143,
+  "payout_ratio": 0.33,
   "inst_count": 372,
   "eps_history": [
-    {
-      "quarter": "2025-10-31",
-      "estimate": -0.72682,
-      "actual": -0.74,
-      "surprise_pct": -1.81
-    },
     {
       "quarter": "2026-01-31",
       "estimate": -0.29958,
@@ -269,9 +263,24 @@
       "estimate": 0.17889,
       "actual": 0.99,
       "surprise_pct": 453.41
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": -0.03396,
+      "actual": 0.6,
+      "surprise_pct": 1866.78
     }
   ],
   "insiders": [
+    {
+      "name": "GOODWIN MICHAEL W.",
+      "role": "Director",
+      "kind": "other",
+      "text": "Stock Award(Grant) at price 0.00 per share.",
+      "value": 0,
+      "shares": 2162,
+      "date": "2026-11-19"
+    },
     {
       "name": "WADE DARRYL L",
       "role": "Director",
@@ -279,6 +288,24 @@
       "text": "Stock Award(Grant) at price 0.00 per share.",
       "value": 0,
       "shares": 2162,
+      "date": "2026-11-19"
+    },
+    {
+      "name": "BILNEY JODY L",
+      "role": "Director",
+      "kind": "other",
+      "text": "Stock Award(Grant) at price 0.00 per share.",
+      "value": 0,
+      "shares": 2162,
+      "date": "2026-11-19"
+    },
+    {
+      "name": "BERQUIST CARL T",
+      "role": "Director",
+      "kind": "other",
+      "text": "Stock Award(Grant) at price 0.00 per share.",
+      "value": 0,
+      "shares": 3209,
       "date": "2026-11-19"
     },
     {
@@ -315,33 +342,6 @@
       "text": "Stock Award(Grant) at price 0.00 per share.",
       "value": 0,
       "shares": 2162,
-      "date": "2026-11-19"
-    },
-    {
-      "name": "GOODWIN MICHAEL W.",
-      "role": "Director",
-      "kind": "other",
-      "text": "Stock Award(Grant) at price 0.00 per share.",
-      "value": 0,
-      "shares": 2162,
-      "date": "2026-11-19"
-    },
-    {
-      "name": "BILNEY JODY L",
-      "role": "Director",
-      "kind": "other",
-      "text": "Stock Award(Grant) at price 0.00 per share.",
-      "value": 0,
-      "shares": 2162,
-      "date": "2026-11-19"
-    },
-    {
-      "name": "BERQUIST CARL T",
-      "role": "Director",
-      "kind": "other",
-      "text": "Stock Award(Grant) at price 0.00 per share.",
-      "value": 0,
-      "shares": 3209,
       "date": "2026-11-19"
     },
     {

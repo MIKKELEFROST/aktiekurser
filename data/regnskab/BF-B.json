@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:10:35.682Z",
+  "updated_at": "2026-12-03T18:24:06.990Z",
   "source": "Yahoo Finance",
   "symbol": "BF-B",
   "summary": "Brown-Forman Corporation, together with its subsidiaries, manufactures, distills, bottles, imports, exports, markets, and sells a variety of alcohol beverages. The company provides spirits, wines, whiskey spirits, whiskey-based flavored liqueurs, ready-to-drink cocktails, ready-to-pour products, vodkas, tequilas, gin, brandy, rum, bourbons, and liqueurs. The company offers its products primarily under the Jack Daniel's, Woodford Reserve, Old Forester, Gentleman Jack, Herradura, el Jimador, Fords Gin, The Glendronach, Chambord, Coopers' Craft, Diplomático, Benriach, Glenglassaugh, and Slane brands. It is also involved in the sale of used barrels, and bulk whiskey and wine; and provision of contract bottling services. The company serves retail customers and consumers through distributors and state governments; and retailers, wholesalers, and provincial governments directly. It operates in the United States, Germany, Australia, the United Kingdom, Canada, Spain, France, Mexico, Poland, Brazil, Türkiye, and internationally. Brown-Forman Corporation was founded in 1870 and is headquartered in Louisville, Kentucky.",
@@ -10,11 +10,11 @@
   "next_earnings": "2026-12-03",
   "earnings_estimated": false,
   "earnings_call": "2026-12-03",
-  "eps_estimate": 0.46232,
+  "eps_estimate": 0.50903,
   "analysts": {
-    "strong_buy": 0,
+    "strong_buy": 1,
     "buy": 1,
-    "hold": 13,
+    "hold": 12,
     "sell": 2,
     "strong_sell": 2,
     "total": 18
@@ -51,11 +51,6 @@
   ],
   "quarterly": [
     {
-      "q": "3Q2025",
-      "revenue": 1036000000,
-      "earnings": 224000000
-    },
-    {
       "q": "4Q2025",
       "revenue": 1056000000,
       "earnings": 267000000
@@ -69,13 +64,18 @@
       "q": "2Q2026",
       "revenue": 911000000,
       "earnings": 176000000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 1015000000,
+      "earnings": 221000000
     }
   ],
   "growth": {
-    "q0": -0.0163,
-    "q1": -0.1224,
-    "y0": 0.103,
-    "y1": 0.0093
+    "q0": -0.1224,
+    "q1": 1.8646001,
+    "y0": 0.1242,
+    "y1": -0.0097
   },
   "ratings": [
     {
@@ -231,9 +231,9 @@
   },
   "extras": {
     "beta": 0.31,
-    "enterprise_value": 15277284352,
-    "ev_ebitda": 12.881,
-    "ev_revenue": 3.902,
+    "enterprise_value": 15497538560,
+    "ev_ebitda": 13.067,
+    "ev_revenue": 3.959,
     "float_shares": 318598636,
     "short_shares": 31059339,
     "short_pct_float": 11,
@@ -246,12 +246,6 @@
   "payout_ratio": 0.59319997,
   "inst_count": 814,
   "eps_history": [
-    {
-      "quarter": "2025-10-31",
-      "estimate": 0.47698,
-      "actual": 0.47,
-      "surprise_pct": -1.46
-    },
     {
       "quarter": "2026-01-31",
       "estimate": 0.4652,
@@ -269,6 +263,12 @@
       "estimate": 0.36859,
       "actual": 0.38,
       "surprise_pct": 3.1
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": 0.46232,
+      "actual": 0.48,
+      "surprise_pct": 3.82
     }
   ],
   "insiders": [
@@ -364,10 +364,6 @@
     }
   ],
   "dividends": [
-    {
-      "date": "2016-08-30",
-      "amount": 0.136
-    },
     {
       "date": "2016-11-30",
       "amount": 0.1464
@@ -519,6 +515,10 @@
     {
       "date": "2025-09-03",
       "amount": 0.227
+    },
+    {
+      "date": "2025-12-05",
+      "amount": 0.231
     },
     {
       "date": "2026-09-03",

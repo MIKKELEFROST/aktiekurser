@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:10:38.438Z",
+  "updated_at": "2026-12-03T18:24:09.400Z",
   "source": "Yahoo Finance",
   "symbol": "URG",
   "summary": "Ur-Energy Inc. engages in the acquisition, exploration, development, and operation of uranium mineral properties in the United States. It holds interests in 12 projects located in the United States. The company's flagship property is the Lost Creek project covering an area of approximately 1,800 unpatented mining claims and three Wyoming mineral leases covering an area of approximately 35,400 acres located in the Great Divide Basin, Wyoming. Ur-Energy Inc. was incorporated in 2004 and is headquartered in Littleton, Colorado.",
@@ -10,7 +10,7 @@
   "next_earnings": "2027-03-10",
   "earnings_estimated": true,
   "earnings_call": "2026-11-10",
-  "eps_estimate": -0.034,
+  "eps_estimate": -0.04667,
   "analysts": {
     "strong_buy": 2,
     "buy": 8,
@@ -72,8 +72,8 @@
     }
   ],
   "growth": {
-    "q0": 0.15,
-    "q1": 0,
+    "q0": -0.1668,
+    "q1": 0.4286,
     "y0": 0.0166,
     "y1": 0.6123
   },
@@ -231,9 +231,9 @@
   },
   "extras": {
     "beta": 1.111,
-    "enterprise_value": 240138608,
-    "ev_ebitda": -3.291,
-    "ev_revenue": 5.831,
+    "enterprise_value": 237108176,
+    "ev_ebitda": -3.25,
+    "ev_revenue": 5.757,
     "float_shares": 371981660,
     "short_shares": 74561626,
     "short_pct_float": 18.88,
@@ -247,16 +247,22 @@
   "inst_count": 225,
   "eps_history": [
     {
-      "quarter": "2025-09-30",
-      "estimate": -0.024,
-      "actual": -0.07,
-      "surprise_pct": -191.67
+      "quarter": "2025-12-31",
+      "estimate": -0.035,
+      "actual": -0.04,
+      "surprise_pct": -14.29
     },
     {
       "quarter": "2026-03-31",
       "estimate": -0.04,
       "actual": -0.07,
       "surprise_pct": -75
+    },
+    {
+      "quarter": "2026-06-30",
+      "estimate": -0.04,
+      "actual": -0.04,
+      "surprise_pct": 0
     },
     {
       "quarter": "2026-09-30",
@@ -294,6 +300,15 @@
       "date": "2026-09-11"
     },
     {
+      "name": "PARKER THOMAS H",
+      "role": "Director",
+      "kind": "sell",
+      "text": "Sale at price 1.48 per share.",
+      "value": 130276,
+      "shares": 87858,
+      "date": "2026-08-25"
+    },
+    {
       "name": "HUBER GARY CHASE PH.D.",
       "role": "Director",
       "kind": "sell",
@@ -305,15 +320,6 @@
     {
       "name": "PARKER THOMAS H",
       "role": "Director",
-      "kind": "sell",
-      "text": "Sale at price 1.48 per share.",
-      "value": 130276,
-      "shares": 87858,
-      "date": "2026-08-25"
-    },
-    {
-      "name": "PARKER THOMAS H",
-      "role": "Director",
       "kind": "other",
       "text": "Conversion of Exercise of derivative security at price 1.04 per share.",
       "value": 91416,
@@ -328,6 +334,15 @@
       "value": 91416,
       "shares": 87858,
       "date": "2026-08-25"
+    },
+    {
+      "name": "CASH JOHN",
+      "role": "Director",
+      "kind": "sell",
+      "text": "Sale at price 1.41 per share.",
+      "value": 109652,
+      "shares": 77751,
+      "date": "2026-08-24"
     },
     {
       "name": "CHANG ROBBY SAI KIT",
@@ -345,15 +360,6 @@
       "text": "Sale at price 1.43 per share.",
       "value": 148284,
       "shares": 103536,
-      "date": "2026-08-24"
-    },
-    {
-      "name": "CASH JOHN",
-      "role": "Director",
-      "kind": "sell",
-      "text": "Sale at price 1.41 per share.",
-      "value": 109652,
-      "shares": 77751,
       "date": "2026-08-24"
     }
   ],

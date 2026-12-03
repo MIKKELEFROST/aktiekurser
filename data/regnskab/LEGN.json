@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:10:37.241Z",
+  "updated_at": "2026-12-03T18:24:08.227Z",
   "source": "Yahoo Finance",
   "symbol": "LEGN",
   "summary": "Legend Biotech Corporation, through its subsidiaries, operates as a biopharmaceutical company that discovers, develops, manufactures, and commercializes novel cell therapies for oncology and other indications in the United States, China, and Europe. Its lead product candidate is ciltacabtagene autoleucel, or cilta-cel, which is a chimeric antigen receptor (CAR-T) therapy for the treatment of multiple myeloma (MM). The company also has a portfolio of earlier-stage autologous CAR-T product candidates targeting various cancers, including acute lymphoblastic leukemia, gastric cancer, esophageal cancer, pancreatic cancer, colorectal cancer, small cell lung cancer, and non-small cell lung cancer. In addition, it develops allogeneic gamma delta CAR-T and allogeneic CAR-NK product candidates targeting B-cell maturation antigen (BCMA) for MM, which are in investigator-initiated Phase 1 clinical trials in China. The company has a collaboration and license agreement with Janssen Biotech, Inc. for the development and commercialization of cilta-cel, as well as a license agreement with Novartis Pharma AG for the development, manufacture, and commercialization of CAR-T cell therapies targeting delta-like ligand protein 3. Legend Biotech Corporation was founded in 2014 and is headquartered in Somerset, New Jersey.",
@@ -10,7 +10,7 @@
   "next_earnings": "2027-03-09",
   "earnings_estimated": false,
   "earnings_call": "2026-11-10",
-  "eps_estimate": 0.01,
+  "eps_estimate": 0.03,
   "analysts": {
     "strong_buy": 5,
     "buy": 3,
@@ -72,8 +72,8 @@
     }
   ],
   "growth": {
-    "q0": 1.0455,
-    "q1": 1.1875,
+    "q0": 1.1875,
+    "q1": null,
     "y0": 1.1869,
     "y1": 2.7667
   },
@@ -143,7 +143,7 @@
     },
     {
       "date": "2026-09-04",
-      "firm": "HC Wainwright & Co.",
+      "firm": "HC Wainwright& Co.",
       "from": "Buy",
       "to": "Buy",
       "action": "reit"
@@ -231,9 +231,9 @@
   },
   "extras": {
     "beta": 0.551,
-    "enterprise_value": 2821859840,
-    "ev_ebitda": 56.325,
-    "ev_revenue": 2.077,
+    "enterprise_value": 2965396992,
+    "ev_ebitda": 59.19,
+    "ev_revenue": 2.183,
     "float_shares": 91000564,
     "short_shares": 12835864,
     "short_pct_float": 15.71,
@@ -247,10 +247,16 @@
   "inst_count": 319,
   "eps_history": [
     {
-      "quarter": "2025-09-30",
-      "estimate": -0.185,
-      "actual": -0.22,
-      "surprise_pct": -18.92
+      "quarter": "2025-12-31",
+      "estimate": 0.18952,
+      "actual": -0.16,
+      "surprise_pct": -184.42
+    },
+    {
+      "quarter": "2026-06-30",
+      "estimate": 0.28,
+      "actual": 0.32,
+      "surprise_pct": 14.29
     },
     {
       "quarter": "2026-09-30",
@@ -344,10 +350,10 @@
     {
       "name": "SANTOS CARLOS E",
       "role": "Chief Financial Officer",
-      "kind": "other",
-      "text": "Stock Award(Grant) at price 0.00 per share.",
-      "value": 0,
-      "shares": 19676,
+      "kind": "sell",
+      "text": "Sale at price 18.53 per share.",
+      "value": 100618,
+      "shares": 5430,
       "date": "2026-09-21"
     }
   ],

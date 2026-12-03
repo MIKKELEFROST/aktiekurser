@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:10:36.701Z",
+  "updated_at": "2026-12-03T18:24:07.807Z",
   "source": "Yahoo Finance",
   "symbol": "GILD",
   "summary": "Gilead Sciences, Inc., a biopharmaceutical company, discovers, develops, and commercializes medicines in the areas of unmet medical need in the United States, Europe, and internationally. The company provides Biktarvy, Descovy, Genvoya, Odefsey, Sunlenca, Symtuza, and YeztugoFor the treatment of HIV-1 infection in patients. It also provides Epclusa, Livdelzi, and Vemlidy to treat chronic hepatitis C virus, primary biliary cholangitis, and chronic hepatitis B virus; Tecartus, a T-cell therapy for the treatment of adult patients; Trodelvy, an injection for intravenous use; and Yescarta, a suspension for intravenous infusion, is a CAR T-cell therapy for the treatment of adult patients. Further, it provides AmBisome, for the treatment of serious invasive fungal infections; and Veklury for the treatment of COVID-19. Additionally, the company engages in the development of various immunotherapies for patients with cancer and other incurable diseases. The company has collaboration agreements with Shenzhen Pregene Biopharma Co., Ltd.; Abingworth; Arcus Biosciences, Inc.; Merck Sharp & Dohme Corp.; Janssen Sciences Ireland Unlimited Company; Japan Tobacco, Inc.; Everest Medicines; Merck & Co, Inc.; Tentarix Biotherapeutics Inc.; and Assembly Biosciences, Inc. It also has research collaboration, option, and license agreement with Merus N.V. for the discovery of novel dual tumor-associated antigens (TAA) targeting trispecific antibodies. The company has a collaboration with Terray Therapeutics, Inc. to discover and develop small molecule therapies; and LEO Pharma to develop, manufacture, and commercialize the small molecule oral STAT6 program. The company has a partnership with Pan American Health Organization (PAHO) to accelerate access to lenacapavir for HIV prevention as pre-exposure prophylaxis (PrEP) across all PAHO member states in Latin America and the Caribbean. The company was incorporated in 1987 and is headquartered in Foster City, California.",
@@ -10,11 +10,11 @@
   "next_earnings": "2027-02-09",
   "earnings_estimated": false,
   "earnings_call": "2026-10-29",
-  "eps_estimate": 1.09332,
+  "eps_estimate": 1.09232,
   "analysts": {
     "strong_buy": 6,
-    "buy": 17,
-    "hold": 5,
+    "buy": 16,
+    "hold": 6,
     "sell": 0,
     "strong_sell": 1,
     "total": 29
@@ -72,10 +72,10 @@
     }
   ],
   "growth": {
-    "q0": -0.4122,
-    "q1": 0.0542,
-    "y0": -1.1216,
-    "y1": 11.2131
+    "q0": -0.4127,
+    "q1": 0.0558,
+    "y0": -1.1216999,
+    "y1": 11.2057
   },
   "ratings": [
     {
@@ -223,17 +223,17 @@
   ],
   "insider_net": {
     "period": "6m",
-    "buys": 18,
-    "sells": 18,
-    "bought": 138472,
-    "sold": 192656,
-    "net_pct": -3
+    "buys": 19,
+    "sells": 20,
+    "bought": 327054,
+    "sold": 396238,
+    "net_pct": -3.8
   },
   "extras": {
     "beta": 0.372,
-    "enterprise_value": 234460446720,
-    "ev_ebitda": 15.993,
-    "ev_revenue": 7.566,
+    "enterprise_value": 234274390016,
+    "ev_ebitda": 15.981,
+    "ev_revenue": 7.56,
     "float_shares": 1237783516,
     "short_shares": 20885074,
     "short_pct_float": 1.69,
@@ -273,13 +273,31 @@
   ],
   "insiders": [
     {
-      "name": "MERCIER JOHANNA",
-      "role": "Officer",
+      "name": "DICKINSON ANDREW D",
+      "role": "Chief Financial Officer",
+      "kind": "sell",
+      "text": "Sale at price 174.25 - 175.65 per share.",
+      "value": 32924583,
+      "shares": 188582,
+      "date": "2026-12-01"
+    },
+    {
+      "name": "O'DAY DANIEL PATRICK",
+      "role": "Chief Executive Officer",
+      "kind": "sell",
+      "text": "Sale at price 174.27 - 175.69 per share.",
+      "value": 2618807,
+      "shares": 15000,
+      "date": "2026-12-01"
+    },
+    {
+      "name": "DICKINSON ANDREW D",
+      "role": "Chief Financial Officer",
       "kind": "other",
-      "text": "Conversion of Exercise of derivative security at price 72.34 per share.",
-      "value": 1808500,
-      "shares": 25000,
-      "date": "2026-11-16"
+      "text": "Conversion of Exercise of derivative security at price 57.92 - 79.50 per share.",
+      "value": 13081180,
+      "shares": 188582,
+      "date": "2026-12-01"
     },
     {
       "name": "MERCIER JOHANNA",
@@ -300,13 +318,13 @@
       "date": "2026-11-16"
     },
     {
-      "name": "KRAMER KELLY A",
-      "role": "Director",
+      "name": "MERCIER JOHANNA",
+      "role": "Officer",
       "kind": "other",
-      "text": "Conversion of Exercise of derivative security at price 66.92 per share.",
-      "value": 694362,
-      "shares": 10376,
-      "date": "2026-11-12"
+      "text": "Conversion of Exercise of derivative security at price 72.34 per share.",
+      "value": 1808500,
+      "shares": 25000,
+      "date": "2026-11-16"
     },
     {
       "name": "KRAMER KELLY A",
@@ -314,6 +332,15 @@
       "kind": "sell",
       "text": "Sale at price 168.23 - 171.44 per share.",
       "value": 1761437,
+      "shares": 10376,
+      "date": "2026-11-12"
+    },
+    {
+      "name": "KRAMER KELLY A",
+      "role": "Director",
+      "kind": "other",
+      "text": "Conversion of Exercise of derivative security at price 66.92 per share.",
+      "value": 694362,
       "shares": 10376,
       "date": "2026-11-12"
     },
@@ -334,33 +361,6 @@
       "value": 5329178,
       "shares": 30881,
       "date": "2026-11-02"
-    },
-    {
-      "name": "O'DAY DANIEL PATRICK",
-      "role": "Chief Executive Officer",
-      "kind": "other",
-      "text": "Conversion of Exercise of derivative security at price 72.34 per share.",
-      "value": 1148832,
-      "shares": 15881,
-      "date": "2026-10-30"
-    },
-    {
-      "name": "BURKHART ERIN",
-      "role": "Officer",
-      "kind": "other",
-      "text": null,
-      "value": null,
-      "shares": 2223,
-      "date": "2026-09-22"
-    },
-    {
-      "name": "MERCIER JOHANNA",
-      "role": "Officer",
-      "kind": "sell",
-      "text": "Sale at price 143.69 - 145.29 per share.",
-      "value": 432646,
-      "shares": 3000,
-      "date": "2026-09-15"
     }
   ],
   "dividends": [

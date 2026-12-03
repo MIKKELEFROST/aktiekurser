@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:10:36.904Z",
+  "updated_at": "2026-12-03T18:24:07.961Z",
   "source": "Yahoo Finance",
   "symbol": "HRL",
   "summary": "Hormel Foods Corporation develops, processes, and distributes various meat, nut, and other food products to foodservice, convenience stores, and commercial customers in the United States and internationally. It operates through three segments: Retail, Foodservice, and International. The company provides perishable products, including fresh meats, frozen items, refrigerated meal solutions, bacon, sausages, hams, guacamole, and other items that require refrigeration, as well as shelf-stable products, such as canned luncheon meats, nut butters, snack nuts, chili, shelf-stable microwaveable meals, hash, stews, tortillas, salsas, tortilla chips, and other items that do not require refrigeration. It sells its products under the HORMEL, ALWAYS TENDER, APPLEGATE, AUSTIN BLUES, BACON 1, BLACK LABEL, BREAD READY, BURKE, CAFÉ H, CERATTI, CHI-CHI'S, COLUMBUS, COMPLEATS, CORN NUTS, CURE 81, DAN'S PRIZE, DI LUSSO, DINTY MOORE, DON MIGUEL, DOÑA MARIA, EMBASA, FAST N EASY, FIRE BRAISED, FONTANINI, HERDEZ, HORMEL GATHERINGS, HOUSE OF TSANG, JENNIE-O, JUSTIN'S, LA VICTORIA, LAYOUT, LLOYD'S, MARY KITCHEN, MR. PEANUT, NATURAL CHOICE, NUT-RITION, OLD SMOKEHOUSE, OVEN READY, PILLOW PACK, PLANTERS, ROSA GRANDE, SADLER'S SMOKEHOUSE, SKIPPY, SPAM, SQUARE TABLE, SPECIAL RECIPE, VALLEY FRESH, and WHOLLY brands through sales personnel, independent brokers, and distributors. The company was formerly known as Geo. A. Hormel & Company and changed its name to Hormel Foods Corporation in January 1995. Hormel Foods Corporation was founded in 1891 and is headquartered in Austin, Minnesota.",
@@ -10,7 +10,7 @@
   "next_earnings": "2026-12-03",
   "earnings_estimated": false,
   "earnings_call": "2026-12-03",
-  "eps_estimate": 0.37239,
+  "eps_estimate": 0.36,
   "analysts": {
     "strong_buy": 2,
     "buy": 1,
@@ -19,17 +19,11 @@
     "strong_sell": 0,
     "total": 10
   },
-  "target_mean": 25.0625,
+  "target_mean": 25.35714,
   "target_high": 28,
   "target_low": 23,
-  "target_analysts": 8,
+  "target_analysts": 7,
   "statements": [
-    {
-      "year": "2022",
-      "revenue": 12458806000,
-      "net": 999987000,
-      "margin": 8
-    },
     {
       "year": "2023",
       "revenue": 12110010000,
@@ -47,14 +41,15 @@
       "revenue": 12106160000,
       "net": 478197000,
       "margin": 4
+    },
+    {
+      "year": "2026",
+      "revenue": 12063194000,
+      "net": 505699000,
+      "margin": 4.2
     }
   ],
   "quarterly": [
-    {
-      "q": "3Q2025",
-      "revenue": 3185661000,
-      "earnings": -56137000
-    },
     {
       "q": "4Q2025",
       "revenue": 3027317000,
@@ -69,13 +64,18 @@
       "q": "2Q2026",
       "revenue": 2961333000,
       "earnings": 59573000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 3101944000,
+      "earnings": 106851000
     }
   ],
   "growth": {
-    "q0": 0.16370001,
-    "q1": 0.0588,
-    "y0": 0.08229999,
-    "y1": 0.061
+    "q0": 0.0588,
+    "q1": 0.075,
+    "y0": 0.0933,
+    "y1": 0.0347
   },
   "ratings": [
     {
@@ -231,9 +231,9 @@
   },
   "extras": {
     "beta": 0.262,
-    "enterprise_value": 14220675072,
-    "ev_ebitda": 11.242,
-    "ev_revenue": 1.171,
+    "enterprise_value": 14149129216,
+    "ev_ebitda": 11.186,
+    "ev_revenue": 1.165,
     "float_shares": 290761335,
     "short_shares": 22355203,
     "short_pct_float": 7.66,
@@ -246,12 +246,6 @@
   "payout_ratio": 1.8831,
   "inst_count": 826,
   "eps_history": [
-    {
-      "quarter": "2025-10-31",
-      "estimate": 0.30192,
-      "actual": 0.32,
-      "surprise_pct": 5.99
-    },
     {
       "quarter": "2026-01-31",
       "estimate": 0.3204,
@@ -269,6 +263,12 @@
       "estimate": 0.3536,
       "actual": 0.37,
       "surprise_pct": 4.64
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": 0.37239,
+      "actual": 0.34,
+      "surprise_pct": -8.7
     }
   ],
   "insiders": [

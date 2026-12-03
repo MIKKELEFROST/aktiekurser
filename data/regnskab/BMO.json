@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:10:35.747Z",
+  "updated_at": "2026-12-03T18:24:07.045Z",
   "source": "Yahoo Finance",
   "symbol": "BMO",
   "summary": "Bank of Montreal provides diversified financial services primarily in North America. It operates through Canadian Personal and Commercial Banking; U.S. Banking; Wealth Management; and Capital Markets segments. The company offers chequing accounts, savings accounts, money markets and certificates of deposits, debit cards, overdrafts, digital banking, credit cards, loans, mortgages, investment and retirement options, and other banking services; and commercial banking products and services, including financing options and treasury and payment solutions, as well as risk management products. It also offers investing, banking, and wealth management advisory; digital investing services; financial solutions for individuals, families, and businesses; offers investment management services to institutional, retail, and high net worth investors; and diversified insurance, and wealth and pension de-risking solutions. In addition, the company provides individual life, critical illness and annuity products, as well as segregated funds, and group creditor and travel insurance to customers; debt and equity capital-raising, loan origination and syndication, balance sheet management, treasury management, mergers and acquisitions advice, restructurings and recapitalizations, trade finance, and risk mitigation services, as well as a range of banking and other operating services. Further, the company offers research and access to financial markets for institutional, corporate and retail clients through an integrated suite of sales and trading solutions related to debt, foreign exchange, interest rates, credit, equities, securitization, and commodities; provides new product development and origination services, as well as risk management and advisory services for hedging strategies, including in interest rates, foreign exchange rates and commodities prices; and funding and liquidity management services. Bank of Montreal was founded in 1817 and is headquartered in Montreal, Canada.",
@@ -7,8 +7,8 @@
   "website": "https://www.bmo.com",
   "employees": 53234,
   "ceo": "Mr. William Darryl White",
-  "next_earnings": "2026-12-02",
-  "earnings_estimated": false,
+  "next_earnings": "2027-02-25",
+  "earnings_estimated": true,
   "earnings_call": "2026-12-02",
   "eps_estimate": 3.71618,
   "analysts": {
@@ -19,17 +19,11 @@
     "strong_sell": 3,
     "total": 14
   },
-  "target_mean": 164.55968,
-  "target_high": 183.7032,
-  "target_low": 143.90282,
+  "target_mean": 165.69205,
+  "target_high": 183.55513,
+  "target_low": 147.5818,
   "target_analysts": 3,
   "statements": [
-    {
-      "year": "2022",
-      "revenue": 33710000000,
-      "net": 13537000000,
-      "margin": 40.2
-    },
     {
       "year": "2023",
       "revenue": 31199000000,
@@ -47,14 +41,15 @@
       "revenue": 36274000000,
       "net": 8273000000,
       "margin": 22.8
+    },
+    {
+      "year": "2026",
+      "revenue": 38957000000,
+      "net": 8926000000,
+      "margin": 22.9
     }
   ],
   "quarterly": [
-    {
-      "q": "3Q2025",
-      "revenue": 9341000000,
-      "earnings": 2125000000
-    },
     {
       "q": "4Q2025",
       "revenue": 9824000000,
@@ -69,13 +64,18 @@
       "q": "2Q2026",
       "revenue": 9896000000,
       "earnings": 1667000000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 9670000000,
+      "earnings": 2363000000
     }
   ],
   "growth": {
     "q0": 0.133,
-    "q1": 0.1454,
-    "y0": 0.2206,
-    "y1": 0.1089
+    "q1": 0.0845,
+    "y0": 0.114300005,
+    "y1": 0.113199994
   },
   "ratings": [
     {
@@ -153,14 +153,14 @@
     {
       "name": "Royal Bank of Canada",
       "kind": "institution",
-      "pct": 6.66,
+      "pct": 6.67,
       "shares": 46062176,
       "date": "2026-09-30"
     },
     {
       "name": "Bank of Montreal /CAN/",
       "kind": "institution",
-      "pct": 4.23,
+      "pct": 4.24,
       "shares": 29272559,
       "date": "2026-09-30"
     },
@@ -202,7 +202,7 @@
     {
       "name": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
       "kind": "fond",
-      "pct": 1.5,
+      "pct": 1.51,
       "shares": 10406411,
       "date": "2026-07-31"
     },
@@ -216,7 +216,7 @@
     {
       "name": "1832 Asset Management L.P.",
       "kind": "institution",
-      "pct": 1.29,
+      "pct": 1.3,
       "shares": 8950307,
       "date": "2026-09-30"
     }
@@ -253,12 +253,6 @@
       "surprise_pct": 8.17
     },
     {
-      "quarter": "2026-01-31",
-      "estimate": 3.20524,
-      "actual": 3.48,
-      "surprise_pct": 8.57
-    },
-    {
       "quarter": "2026-04-30",
       "estimate": 3.4465,
       "actual": 3.67,
@@ -269,6 +263,12 @@
       "estimate": 3.75564,
       "actual": 3.96,
       "surprise_pct": 5.44
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": 3.71618,
+      "actual": 3.74,
+      "surprise_pct": 0.64
     }
   ],
   "insiders": [

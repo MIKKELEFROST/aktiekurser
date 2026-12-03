@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:10:36.740Z",
+  "updated_at": "2026-12-03T18:24:07.838Z",
   "source": "Yahoo Finance",
   "symbol": "GOOD",
   "summary": "Gladstone Commercial Corporation is a real estate investment trust focused on acquiring, owning, and operating net leased industrial and office properties across the United States. Gladstone Commercial Corporation was established on February 14, 2003 and incorporated in Maryland and is based in McLean, Virginia.",
@@ -223,17 +223,17 @@
   ],
   "insider_net": {
     "period": "6m",
-    "buys": 0,
-    "sells": 0,
-    "bought": 0,
-    "sold": null,
-    "net_pct": null
+    "buys": 7,
+    "sells": 1,
+    "bought": 29023,
+    "sold": 11000,
+    "net_pct": 3
   },
   "extras": {
     "beta": 1.095,
-    "enterprise_value": 1454484480,
-    "ev_ebitda": 11.719,
-    "ev_revenue": 8.467,
+    "enterprise_value": 1448169088,
+    "ev_ebitda": 11.668,
+    "ev_revenue": 8.43,
     "float_shares": 48442931,
     "short_shares": 4357274,
     "short_pct_float": 9.09,
@@ -272,6 +272,15 @@
     }
   ],
   "insiders": [
+    {
+      "name": "PARKER ANTHONY W",
+      "role": "Director",
+      "kind": "sell",
+      "text": "Sale at price 9.12 per share.",
+      "value": 100364,
+      "shares": 11000,
+      "date": "2026-12-01"
+    },
     {
       "name": "COOPER ARTHUR S",
       "role": "Chief Executive Officer",
@@ -352,15 +361,6 @@
       "value": 1266,
       "shares": 100,
       "date": "2026-05-01"
-    },
-    {
-      "name": "CARTER RYAN STUART",
-      "role": "Officer",
-      "kind": "buy",
-      "text": "Purchase at price 11.48 per share.",
-      "value": 1148,
-      "shares": 100,
-      "date": "2026-04-01"
     }
   ],
   "dividends": [
