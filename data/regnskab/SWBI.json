@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:24:09.204Z",
+  "updated_at": "2026-12-04T23:29:07.240Z",
   "source": "Yahoo Finance",
   "symbol": "SWBI",
   "summary": "Smith & Wesson Brands, Inc. engages in the design, manufacture, and sale of firearms worldwide. It offers handguns, including revolvers and pistols; long guns, such as modern sporting rifles, pistol caliber carbines, and lever-action rifles; handcuffs; suppressors; and other firearm-related products. It also provides manufacturing services comprising forging, heat treating, rapid prototyping, tooling, finishing, plating, machining, and custom plastic injection molding, assembly, and distribution services to other businesses; and sells parts purchased through third parties. The company sells its products to firearm enthusiasts, collectors, hunters, sportsmen, competitive shooters, individuals desiring home and personal protection, law enforcement, security agencies and officers, and military agencies. It markets its products through independent dealers, retailers, in-store retails, and direct to consumers, and range operations; print, broadcast, and digital advertising campaigns; social and electronic media; and in-store retail merchandising strategies. In addition, the company manufactures firearm accessories and other products, such as headwear, apparel, accessories, magazines, and closeouts. Smith & Wesson Brands, Inc. was formerly known as American Outdoor Brands Corporation and changed its name to Smith & Wesson Brands, Inc. in June 2020. The company was founded in 1852 and is based in Maryville, Tennessee.",
@@ -7,10 +7,10 @@
   "website": "https://www.smith-wesson.com",
   "employees": 1378,
   "ceo": "Mr. Mark Peter Smith",
-  "next_earnings": "2026-12-03",
-  "earnings_estimated": false,
+  "next_earnings": "2027-03-04",
+  "earnings_estimated": true,
   "earnings_call": "2026-12-03",
-  "eps_estimate": 0.08,
+  "eps_estimate": 0.12,
   "analysts": {
     "strong_buy": 0,
     "buy": 2,
@@ -51,11 +51,6 @@
   ],
   "quarterly": [
     {
-      "q": "3Q2025",
-      "revenue": 124670000,
-      "earnings": 1917000
-    },
-    {
       "q": "4Q2025",
       "revenue": 135709000,
       "earnings": 3753000
@@ -69,11 +64,16 @@
       "q": "2Q2026",
       "revenue": 112587000,
       "earnings": 2588000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 151844000,
+      "earnings": 3671000
     }
   ],
   "growth": {
-    "q0": 1,
-    "q1": 0.5,
+    "q0": 0.5,
+    "q1": -0.19440001,
     "y0": 0.3415,
     "y1": 0.090900004
   },
@@ -230,11 +230,11 @@
     "net_pct": null
   },
   "extras": {
-    "beta": 0.841,
-    "enterprise_value": 756885760,
-    "ev_ebitda": 11.949,
-    "ev_revenue": 1.373,
-    "float_shares": 36455108,
+    "beta": null,
+    "enterprise_value": 999041472,
+    "ev_ebitda": 14.199,
+    "ev_revenue": 1.727,
+    "float_shares": 43893459,
     "short_shares": 1860010,
     "short_pct_float": 3.5,
     "short_ratio": 2.82,
@@ -243,15 +243,9 @@
   },
   "ex_dividend": "2026-09-17",
   "dividend_date": null,
-  "payout_ratio": 0.96300006,
+  "payout_ratio": 0.8966,
   "inst_count": 275,
   "eps_history": [
-    {
-      "quarter": "2025-10-31",
-      "estimate": 0.02,
-      "actual": 0.04,
-      "surprise_pct": 100
-    },
     {
       "quarter": "2026-01-31",
       "estimate": 0.05,
@@ -269,6 +263,12 @@
       "estimate": -0.05,
       "actual": 0.06,
       "surprise_pct": 220
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": 0.08,
+      "actual": 0.15,
+      "surprise_pct": 87.5
     }
   ],
   "insiders": [

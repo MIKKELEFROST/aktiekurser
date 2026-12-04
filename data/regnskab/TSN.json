@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:24:09.340Z",
+  "updated_at": "2026-12-04T23:29:07.358Z",
   "source": "Yahoo Finance",
   "symbol": "TSN",
   "summary": "Tyson Foods, Inc., together with its subsidiaries, operates as a food products company worldwide. It operates through four segments: Beef, Pork, Chicken, and Prepared Foods. The company processes live fed cattle and hog; fabricates dressed beef and pork carcasses into primal and sub-primal meat cuts, as well as case ready beef and pork, and fully cooked meats; raises and processes chicken into fresh, frozen, and value-added chicken products, including breaded chicken strips, nuggets, patties, and other ready-to-fix or fully cooked chicken parts; and supplies poultry breeding stock. It also manufactures and markets frozen and refrigerated food products, including ready-to-eat sandwich, flame-grilled hamburger, Philly steak, pepperoni, bacon, breakfast sausage, turkey, lunchmeat, hot dogs, flour and corn tortilla products, appetizers, snacks, prepared meals, ethnic foods, side dishes, meat dishes, breadstick, and processed meats under the Tyson, Jimmy Dean, Hillshire Farm, Ball Park, Wright, Aidells, Gallo Salame, ibp, and State Fair brands. The company sells its products through its sales staff to grocery retailers, grocery wholesalers, meat distributors, warehouse club stores, military commissaries, industrial food processing companies, chain restaurants or their distributors, live markets, international export companies, and domestic distributors who serve restaurants and food service operations, such as plant and school cafeterias, convenience stores, hospitals, and other vendors, as well as through independent brokers and trading companies. Tyson Foods, Inc. was founded in 1935 and is headquartered in Springdale, Arkansas.",
@@ -75,7 +75,7 @@
     "q0": -0.12529999,
     "q1": -0.1073,
     "y0": 0.0356,
-    "y1": 0.33240002
+    "y1": 0.2917
   },
   "ratings": [
     {
@@ -223,18 +223,18 @@
   ],
   "insider_net": {
     "period": "6m",
-    "buys": 19,
+    "buys": 22,
     "sells": 1,
-    "bought": 805315,
+    "bought": 906499,
     "sold": 20357,
-    "net_pct": 9.2
+    "net_pct": 10.5
   },
   "extras": {
-    "beta": 0.374,
-    "enterprise_value": 29644611584,
-    "ev_ebitda": 10.442,
-    "ev_revenue": 0.525,
-    "float_shares": 267128019,
+    "beta": 0.335,
+    "enterprise_value": 29579151360,
+    "ev_ebitda": 10.419,
+    "ev_revenue": 0.524,
+    "float_shares": 267121128,
     "short_shares": 11192635,
     "short_pct_float": 4.17,
     "short_ratio": 3.07,
@@ -273,13 +273,31 @@
   ],
   "insiders": [
     {
-      "name": "DECKINGER ADAM S.",
+      "name": "THOMAS PHILLIP W",
       "role": "Officer",
-      "kind": "sell",
-      "text": "Sale at price 64.97 per share.",
-      "value": 1322594,
-      "shares": 20357,
-      "date": "2026-11-20"
+      "kind": "other",
+      "text": "Conversion of Exercise of derivative security at price 58.34 per share.",
+      "value": 131907,
+      "shares": 2261,
+      "date": "2026-11-27"
+    },
+    {
+      "name": "CALAWAY CURT",
+      "role": "Chief Financial Officer",
+      "kind": "other",
+      "text": "Conversion of Exercise of derivative security at price 58.34 per share.",
+      "value": 326062,
+      "shares": 5589,
+      "date": "2026-11-27"
+    },
+    {
+      "name": "TYSON JOHN H",
+      "role": "Chairman of the Board",
+      "kind": "other",
+      "text": "Conversion of Exercise of derivative security at price 58.34 per share.",
+      "value": 5445106,
+      "shares": 93334,
+      "date": "2026-11-27"
     },
     {
       "name": "KING DONNIE D",
@@ -343,24 +361,6 @@
       "value": 0,
       "shares": 49110,
       "date": "2026-11-20"
-    },
-    {
-      "name": "HANSON JACQUELINE",
-      "role": "Officer",
-      "kind": "other",
-      "text": "Stock Award(Grant) at price 0.00 per share.",
-      "value": 0,
-      "shares": 24235,
-      "date": "2026-11-20"
-    },
-    {
-      "name": "TYSON JOHN H",
-      "role": "Chairman of the Board",
-      "kind": "other",
-      "text": "Conversion of Exercise of derivative security at price 63.65 per share.",
-      "value": 7835453,
-      "shares": 123102,
-      "date": "2026-11-17"
     }
   ],
   "dividends": [

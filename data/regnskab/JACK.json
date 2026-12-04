@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:24:08.104Z",
+  "updated_at": "2026-12-04T23:29:06.275Z",
   "source": "Yahoo Finance",
   "symbol": "JACK",
   "summary": "Jack in the Box Inc., together with its subsidiaries, develops, operates, and franchises quick-service restaurants (QSR) in the United States. It operates through Jack in the Box and Del Taco segments. The company engages in the operation of a hamburger chain under the Jack in the Box brand; and a Mexican-American QSR chain under the Del Taco brand. The company was formerly known as Foodmaker, Inc and changed its name to Jack in the Box Inc. in November 1999. Jack in the Box Inc. was founded in 1951 and is headquartered in San Diego, California.",
@@ -51,6 +51,11 @@
   ],
   "quarterly": [
     {
+      "q": "2Q2025",
+      "revenue": 332987000,
+      "earnings": 22027000
+    },
+    {
       "q": "3Q2025",
       "revenue": 326193000,
       "earnings": 5796000
@@ -64,11 +69,6 @@
       "q": "1Q2026",
       "revenue": 254264000,
       "earnings": 10245000
-    },
-    {
-      "q": "2Q2026",
-      "revenue": 257657000,
-      "earnings": 20122000
     }
   ],
   "growth": {
@@ -224,16 +224,16 @@
   "insider_net": {
     "period": "6m",
     "buys": 3,
-    "sells": 5,
+    "sells": 9,
     "bought": 9216,
-    "sold": 29824,
-    "net_pct": -1.1
+    "sold": 33033,
+    "net_pct": -1.3
   },
   "extras": {
-    "beta": 1.433,
-    "enterprise_value": 2706115072,
-    "ev_ebitda": 12.195,
-    "ev_revenue": 1.896,
+    "beta": 1.353,
+    "enterprise_value": 2708416768,
+    "ev_ebitda": 12.206,
+    "ev_revenue": 1.897,
     "float_shares": 12436261,
     "short_shares": 5401227,
     "short_pct_float": 28.6,
@@ -272,6 +272,42 @@
     }
   ],
   "insiders": [
+    {
+      "name": "HOOPER DAWN E",
+      "role": "Chief Financial Officer",
+      "kind": "sell",
+      "text": "Sale at price 13.87 per share.",
+      "value": 10111,
+      "shares": 729,
+      "date": "2026-12-03"
+    },
+    {
+      "name": "COOK RICHARD D",
+      "role": "Chief Technology Officer",
+      "kind": "sell",
+      "text": "Sale at price 13.87 per share.",
+      "value": 13301,
+      "shares": 959,
+      "date": "2026-12-03"
+    },
+    {
+      "name": "INGRAM VAN",
+      "role": "Officer",
+      "kind": "sell",
+      "text": "Sale at price 13.87 per share.",
+      "value": 5187,
+      "shares": 374,
+      "date": "2026-12-03"
+    },
+    {
+      "name": "SUPER SARAH LUCIE",
+      "role": "Officer",
+      "kind": "sell",
+      "text": "Sale at price 13.87 per share.",
+      "value": 15908,
+      "shares": 1147,
+      "date": "2026-12-03"
+    },
     {
       "name": "MYERS JAMES M",
       "role": "Director",
@@ -325,42 +361,6 @@
       "value": 82702,
       "shares": 5626,
       "date": "2026-07-21"
-    },
-    {
-      "name": "KING MARK JAMES",
-      "role": "Chief Executive Officer",
-      "kind": "sell",
-      "text": "Sale at price 12.53 per share.",
-      "value": 74065,
-      "shares": 5911,
-      "date": "2026-06-18"
-    },
-    {
-      "name": "MYERS JAMES M",
-      "role": "Director",
-      "kind": "other",
-      "text": "Stock Award(Grant) at price 0.00 per share.",
-      "value": 0,
-      "shares": 2196,
-      "date": "2026-06-01"
-    },
-    {
-      "name": "DIAZ GUILLERMO JR.",
-      "role": "Director",
-      "kind": "buy",
-      "text": "Purchase at price 11.56 per share.",
-      "value": 68921,
-      "shares": 5962,
-      "date": "2026-05-28"
-    },
-    {
-      "name": "DIAZ GUILLERMO JR.",
-      "role": "Director",
-      "kind": "buy",
-      "text": "Purchase at price 11.51 per share.",
-      "value": 68623,
-      "shares": 5962,
-      "date": "2026-05-28"
     }
   ],
   "dividends": [

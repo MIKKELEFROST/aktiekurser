@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:24:07.460Z",
+  "updated_at": "2026-12-04T23:29:05.734Z",
   "source": "Yahoo Finance",
   "symbol": "DOCU",
   "summary": "DocuSign, Inc. provides electronic signature solution in the United States and internationally. The company offers AI-powered intelligent agreement management (IAM) platform to optimize the gain intelligence and automation across the entire agreement lifecycle; and provides e-signature solution that enables sending and signing of agreements on various devices; Contract Lifecycle Management (CLM), which automates workflows across the entire agreement process; and Document Generation streamlines the process of generating new, custom agreements. It also provides Identify, a signer-identification option for checking government-issued IDs; Standards-Based Signatures, which support signatures that involve digital certificates; Monitor that uses advanced analytics; Notary which enables notaries public to conduct remote online notarization transactions; and Web Forms. In addition, the company offers Real Estate for eSignature that provides a way for brokers and agents to manage the entire real estate transaction digitally. eSignature and CLM are Federal Risk and Authorization Management Program (FedRAMP), an authorized version of DocuSign eSignature for U.S. federal government agencies; and life sciences modules that support compliance with the electronic signature practices. The company sells its products through direct and partner-assisted sales, and digital self-service purchasing. DocuSign, Inc. was incorporated in 2003 and is headquartered in San Francisco, California.",
@@ -7,10 +7,10 @@
   "website": "https://www.docusign.com",
   "employees": 7044,
   "ceo": "Mr. Allan C. Thygesen",
-  "next_earnings": "2026-12-03",
-  "earnings_estimated": false,
+  "next_earnings": "2027-03-16",
+  "earnings_estimated": true,
   "earnings_call": "2026-12-03",
-  "eps_estimate": 1.17892,
+  "eps_estimate": 1.17833,
   "analysts": {
     "strong_buy": 2,
     "buy": 2,
@@ -19,9 +19,9 @@
     "strong_sell": 1,
     "total": 19
   },
-  "target_mean": 73.93333,
+  "target_mean": 76.53333,
   "target_high": 90,
-  "target_low": 60,
+  "target_low": 61,
   "target_analysts": 15,
   "statements": [
     {
@@ -51,11 +51,6 @@
   ],
   "quarterly": [
     {
-      "q": "3Q2025",
-      "revenue": 818350000,
-      "earnings": 83725000
-    },
-    {
       "q": "4Q2025",
       "revenue": 836860000,
       "earnings": 90303000
@@ -69,13 +64,18 @@
       "q": "2Q2026",
       "revenue": 875746000,
       "earnings": 77715000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 896906000,
+      "earnings": 110618000
     }
   ],
   "growth": {
-    "q0": 0.1672,
-    "q1": 0.17629999,
-    "y0": 0.2034,
-    "y1": 0.1288
+    "q0": 0.1667,
+    "q1": 0.111099996,
+    "y0": 0.2183,
+    "y1": 0.114700004
   },
   "ratings": [
     {
@@ -223,18 +223,18 @@
   ],
   "insider_net": {
     "period": "6m",
-    "buys": 34,
+    "buys": 37,
     "sells": 20,
-    "bought": 430369,
+    "bought": 434231,
     "sold": 238075,
-    "net_pct": 24.1
+    "net_pct": 24.5
   },
   "extras": {
-    "beta": 0.787,
-    "enterprise_value": 14563210240,
-    "ev_ebitda": 32.974,
-    "ev_revenue": 4.333,
-    "float_shares": 185766085,
+    "beta": null,
+    "enterprise_value": 13845487616,
+    "ev_ebitda": 27.287,
+    "ev_revenue": 4.025,
+    "float_shares": 186771592,
     "short_shares": 11507700,
     "short_pct_float": 8.19,
     "short_ratio": 4.62,
@@ -246,12 +246,6 @@
   "payout_ratio": 0,
   "inst_count": 991,
   "eps_history": [
-    {
-      "quarter": "2025-10-31",
-      "estimate": 0.91571,
-      "actual": 1.01,
-      "surprise_pct": 10.3
-    },
     {
       "quarter": "2026-01-31",
       "estimate": 0.94961,
@@ -269,18 +263,15 @@
       "estimate": 1.08564,
       "actual": 1.16,
       "surprise_pct": 6.85
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": 1.17892,
+      "actual": 1.25,
+      "surprise_pct": 6.03
     }
   ],
   "insiders": [
-    {
-      "name": "WILDEROTTER MARY AGNES",
-      "role": "Director",
-      "kind": "sell",
-      "text": "Sale at price 78.46 per share.",
-      "value": 85992,
-      "shares": 1096,
-      "date": "2026-12-02"
-    },
     {
       "name": "MARRS ANNA",
       "role": "Director",
@@ -291,13 +282,13 @@
       "date": "2026-12-02"
     },
     {
-      "name": "HANSEN PAULA",
-      "role": "Officer",
+      "name": "WILDEROTTER MARY AGNES",
+      "role": "Director",
       "kind": "sell",
-      "text": "Sale at price 76.47 per share.",
-      "value": 252351,
-      "shares": 3300,
-      "date": "2026-12-01"
+      "text": "Sale at price 78.46 per share.",
+      "value": 85992,
+      "shares": 1096,
+      "date": "2026-12-02"
     },
     {
       "name": "BRIGGS TERESA",
@@ -309,7 +300,16 @@
       "date": "2026-12-01"
     },
     {
-      "name": "WILDEROTTER MARY AGNES",
+      "name": "HANSEN PAULA",
+      "role": "Officer",
+      "kind": "sell",
+      "text": "Sale at price 76.47 per share.",
+      "value": 252351,
+      "shares": 3300,
+      "date": "2026-12-01"
+    },
+    {
+      "name": "HAYES CAIN A.",
       "role": "Director",
       "kind": "other",
       "text": null,
@@ -327,7 +327,7 @@
       "date": "2026-12-01"
     },
     {
-      "name": "BEER JAMES ALEXANDER",
+      "name": "IRVING BLAKE J",
       "role": "Director",
       "kind": "other",
       "text": null,
@@ -347,20 +347,20 @@
     {
       "name": "BEER JAMES ALEXANDER",
       "role": "Director",
-      "kind": "sell",
-      "text": "Sale at price 80.00 per share.",
-      "value": 36000,
-      "shares": 450,
-      "date": "2026-11-30"
+      "kind": "other",
+      "text": null,
+      "value": null,
+      "shares": 1096,
+      "date": "2026-12-01"
     },
     {
-      "name": "HANSEN PAULA",
-      "role": "Officer",
-      "kind": "sell",
-      "text": "Sale at price 81.82 per share.",
-      "value": 270006,
-      "shares": 3300,
-      "date": "2026-11-02"
+      "name": "WILDEROTTER MARY AGNES",
+      "role": "Director",
+      "kind": "other",
+      "text": null,
+      "value": null,
+      "shares": 1096,
+      "date": "2026-12-01"
     }
   ],
   "dividends": [],

@@ -1,35 +1,29 @@
 {
-  "updated_at": "2026-12-03T18:24:07.296Z",
+  "updated_at": "2026-12-04T23:29:05.601Z",
   "source": "Yahoo Finance",
   "symbol": "COO",
   "summary": "The Cooper Companies, Inc., together with its subsidiaries, develops, manufactures, and markets contact lens wearers. The company operates in two segments, CooperVision and CooperSurgical. The CooperVision segment offers spherical, toric, and multifocal contact lenses that address vision challenges, such as astigmatism, presbyopia, and myopia. Its CooperSurgical segment focuses on family and women's health care, which provides fertility products and services, medical devices, and contraception, as well as cryostorage, such as cord blood and cord tissue storage. This segment offers Paragard, a hormone-free intrauterine device; and fertility consumables and equipment, donor gamete services, and genomic services, including genetic testing. The company sells its products to distributors, group purchasing organizations, eye care and health care professionals, including independent practices, corporate retailers, hospitals and clinics, and authorized resellers. The Cooper Companies, Inc. was founded in 1958 and is headquartered in San Ramon, California.",
   "industry": "Medical Instruments & Supplies",
   "website": "https://www.coopercos.com",
-  "employees": 15000,
+  "employees": null,
   "ceo": null,
-  "next_earnings": "2026-12-03",
-  "earnings_estimated": false,
+  "next_earnings": "2027-03-11",
+  "earnings_estimated": true,
   "earnings_call": "2026-12-03",
-  "eps_estimate": 1.06807,
+  "eps_estimate": 1.05396,
   "analysts": {
-    "strong_buy": 2,
+    "strong_buy": 3,
     "buy": 2,
-    "hold": 13,
+    "hold": 12,
     "sell": 0,
     "strong_sell": 0,
     "total": 17
   },
-  "target_mean": 65.46667,
+  "target_mean": 65.2,
   "target_high": 75,
   "target_low": 58,
   "target_analysts": 15,
   "statements": [
-    {
-      "year": "2022",
-      "revenue": 3308400000,
-      "net": 385800000,
-      "margin": 11.7
-    },
     {
       "year": "2023",
       "revenue": 3593200000,
@@ -47,14 +41,15 @@
       "revenue": 4092400000,
       "net": 374900000,
       "margin": 9.2
+    },
+    {
+      "year": "2026",
+      "revenue": 4246300000,
+      "net": 596600000,
+      "margin": 14
     }
   ],
   "quarterly": [
-    {
-      "q": "3Q2025",
-      "revenue": 1065200000,
-      "earnings": 84600000
-    },
     {
       "q": "4Q2025",
       "revenue": 1024100000,
@@ -69,13 +64,18 @@
       "q": "2Q2026",
       "revenue": 1066200000,
       "earnings": 432800000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 1074600000,
+      "earnings": 110900000
     }
   ],
   "growth": {
-    "q0": -0.0712,
-    "q1": 0.0044,
-    "y0": 0.0996,
-    "y1": 0.037100002
+    "q0": -0.0419,
+    "q1": -0.041199997,
+    "y0": 0.0114,
+    "y1": 0.0828
   },
   "ratings": [
     {
@@ -230,11 +230,11 @@
     "net_pct": null
   },
   "extras": {
-    "beta": 0.818,
-    "enterprise_value": 13968545792,
-    "ev_ebitda": 14.988,
-    "ev_revenue": 3.297,
-    "float_shares": 188772865,
+    "beta": null,
+    "enterprise_value": 13869687808,
+    "ev_ebitda": 14.319,
+    "ev_revenue": 3.266,
+    "float_shares": 188221608,
     "short_shares": 10055466,
     "short_pct_float": 6.05,
     "short_ratio": 3.74,
@@ -246,12 +246,6 @@
   "payout_ratio": 0,
   "inst_count": 957,
   "eps_history": [
-    {
-      "quarter": "2025-10-31",
-      "estimate": 1.11337,
-      "actual": 1.15,
-      "surprise_pct": 3.29
-    },
     {
       "quarter": "2026-01-31",
       "estimate": 1.02752,
@@ -269,6 +263,12 @@
       "estimate": 1.12007,
       "actual": 1.15,
       "surprise_pct": 2.67
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": 1.06807,
+      "actual": 1.08,
+      "surprise_pct": 1.12
     }
   ],
   "insiders": [
@@ -318,6 +318,15 @@
       "date": "2026-04-01"
     },
     {
+      "name": "WEISS ROBERT S",
+      "role": "Director",
+      "kind": "other",
+      "text": null,
+      "value": null,
+      "shares": 3654,
+      "date": "2026-04-01"
+    },
+    {
       "name": "LUCCHESE CYNTHIA L",
       "role": "Director",
       "kind": "other",
@@ -336,15 +345,6 @@
       "date": "2026-04-01"
     },
     {
-      "name": "WEISS ROBERT S",
-      "role": "Director",
-      "kind": "other",
-      "text": null,
-      "value": null,
-      "shares": 3654,
-      "date": "2026-04-01"
-    },
-    {
       "name": "ROSEBROUGH WALTER M JR",
       "role": "Director",
       "kind": "other",
@@ -354,7 +354,7 @@
       "date": "2026-04-01"
     },
     {
-      "name": "RIVAS MARIA",
+      "name": "JAY COLLEEN E",
       "role": "Director",
       "kind": "other",
       "text": null,
