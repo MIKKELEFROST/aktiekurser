@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:28:32.260Z",
+  "updated_at": "2026-12-09T02:09:38.499Z",
   "source": "Yahoo Finance",
   "symbol": "GME",
   "summary": "GameStop Corp., a specialty retailer, provides games, collectibles, and entertainment products through its stores and e-commerce platforms in United States, Australia and Europe. The company sells new and pre-owned gaming platforms; accessories, such as controllers, gaming headsets, and other peripheral devices; new and pre-owned gaming software; and in-game digital currency, digital downloadable content, and full-game downloads. It also sells collectibles comprising apparel, toys, trading cards, gadgets, and other retail products for pop culture and technology enthusiasts. The company operates stores and e-commerce sites under the GameStop, EB Games, and Micromania brands; and pop culture themed stores that sell collectibles, apparel, gadgets, electronics, toys, and other retail products under the Zing Pop Culture brand. The company was formerly known as GSC Holdings Corp. GameStop Corp. was founded in 1996 and is based in Grapevine, Texas.",
@@ -10,7 +10,7 @@
   "next_earnings": "2026-12-08",
   "earnings_estimated": false,
   "earnings_call": null,
-  "eps_estimate": 0.37,
+  "eps_estimate": 0.34667,
   "analysts": {
     "strong_buy": 1,
     "buy": 1,
@@ -51,11 +51,6 @@
   ],
   "quarterly": [
     {
-      "q": "1Q2025",
-      "revenue": 732400000,
-      "earnings": 44800000
-    },
-    {
       "q": "2Q2025",
       "revenue": 972200000,
       "earnings": 168600000
@@ -69,11 +64,16 @@
       "q": "2Q2026",
       "revenue": 790200000,
       "earnings": 0
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 746000000,
+      "earnings": 33300000
     }
   ],
   "growth": {
-    "q0": 0.5417,
-    "q1": null,
+    "q0": null,
+    "q1": -0.05,
     "y0": null,
     "y1": 0.0398
   },
@@ -231,9 +231,9 @@
   },
   "extras": {
     "beta": 1.624,
-    "enterprise_value": 12238575616,
-    "ev_ebitda": 24.196,
-    "ev_revenue": 3.447,
+    "enterprise_value": 12092270592,
+    "ev_ebitda": 23.907,
+    "ev_revenue": 3.406,
     "float_shares": 460427784,
     "short_shares": 41054446,
     "short_pct_float": 8.83,
@@ -247,12 +247,6 @@
   "inst_count": 536,
   "eps_history": [
     {
-      "quarter": "2025-10-31",
-      "estimate": 0.2,
-      "actual": 0.24,
-      "surprise_pct": 20
-    },
-    {
       "quarter": "2026-04-30",
       "estimate": 0.16,
       "actual": 0.3,
@@ -263,6 +257,12 @@
       "estimate": 0.27,
       "actual": 0.27,
       "surprise_pct": 0
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": 0.37,
+      "actual": 0.3,
+      "surprise_pct": -18.92
     }
   ],
   "insiders": [

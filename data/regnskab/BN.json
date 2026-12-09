@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:28:31.661Z",
+  "updated_at": "2026-12-09T02:09:37.745Z",
   "source": "Yahoo Finance",
   "symbol": "BN",
   "summary": "Brookfield Corporation is a multi-asset manager focused on real estate, credit, renewable power and transition, infrastructure, venture capital, and private equity including growth capital and emerging growth investments. It manages a range of public and private investment products and services for institutional and retail clients. It typically makes investments in sizeable, premier assets across geographies and asset classes. It invests both its own capital as well as capital from other investors. Within private equity and venture capital, it focuses on acquisitions, early ventures, control buyouts, financially distressed buyouts, corporate carve-outs, recapitalizations, convertible, senior and mezzanine financings, operational and capital structure restructuring, strategic re-direction, turnarounds, and underperforming midmarket companies. It invests in both public debt and equity markets. It invests in private equity sectors with focus on business services including infrastructure, healthcare, road fuel distribution and marketing, and real estate; industrials including manufacturers of automotive batteries, graphite electrodes, smart cards, returnable plastic packaging, consumable products for lab testing, and sanitation management and development; and residential/infrastructure services. The firm provides essential business services including business process outsourcing, financial services, software and technology services, and real estaterelated services, among others. The firm also invests in energy transition. It targets companies that likely possess underlying real assets, primarily in sectors such as industrial products, building materials, metals, mining, homebuilding, oil and gas, paper and packaging, manufacturing, and forest products. It invests globally with focus on North America including Brazil, the United States, and Canada; Europe; Australia; the Middle East and North Africa; and Asia-Pacific. The firm considers equity investments in the range of $2 million to $500 million. It has a four-year investment period and a 10-year term with two one-year extensions. The firm prefers to take both minority and majority stakes. Brookfield Corporation was founded in 1997 and is based in Toronto, Canada, with additional offices across North America, South America, Europe, the Middle East, and Asia.",
@@ -11,11 +11,18 @@
   "earnings_estimated": true,
   "earnings_call": "2026-11-12",
   "eps_estimate": null,
-  "analysts": null,
-  "target_mean": null,
-  "target_high": null,
-  "target_low": null,
-  "target_analysts": null,
+  "analysts": {
+    "strong_buy": 0,
+    "buy": 1,
+    "hold": 0,
+    "sell": 0,
+    "strong_sell": 0,
+    "total": 1
+  },
+  "target_mean": 51,
+  "target_high": 51,
+  "target_low": 51,
+  "target_analysts": 1,
   "statements": [
     {
       "year": "2020",
@@ -64,7 +71,12 @@
       "earnings": 0
     }
   ],
-  "growth": null,
+  "growth": {
+    "q0": null,
+    "q1": null,
+    "y0": null,
+    "y1": 0.2893
+  },
   "ratings": [
     {
       "date": "2026-11-10",
@@ -219,9 +231,9 @@
   },
   "extras": {
     "beta": 1.585,
-    "enterprise_value": 498608766976,
-    "ev_ebitda": 14.803,
-    "ev_revenue": 5.99,
+    "enterprise_value": 499654950912,
+    "ev_ebitda": 14.834,
+    "ev_revenue": 6.002,
     "float_shares": 1906668512,
     "short_shares": 17144343,
     "short_pct_float": null,
@@ -232,7 +244,7 @@
   "ex_dividend": "2026-12-16",
   "dividend_date": null,
   "payout_ratio": 0.27,
-  "inst_count": null,
+  "inst_count": 1303,
   "eps_history": [],
   "insiders": [
     {

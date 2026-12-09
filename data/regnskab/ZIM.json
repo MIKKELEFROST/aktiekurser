@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:28:33.712Z",
+  "updated_at": "2026-12-09T02:09:40.039Z",
   "source": "Yahoo Finance",
   "symbol": "ZIM",
   "summary": "ZIM Integrated Shipping Services Ltd., together with its subsidiaries, provides container shipping and related services in Israel and internationally. The company offers door-to-door and port-to-port transportation services for various types of customers, including end-users, consolidators, and freight forwarders. It also provides ZIMonitor, a reefer cargo tracking service, a device attached to the engine of the reefer, and allows customers to track and monitor, cargo, such as pharmaceuticals, food and delicate electronics. As of December 31, 2025, it operated a fleet of 128 vessels, such as 115 container vessels and 13 vehicle transport vessels, as well as a network of 56 weekly lines. ZIM Integrated Shipping Services Ltd. was incorporated in 1945 and is headquartered in Haifa, Israel.",
@@ -10,7 +10,7 @@
   "next_earnings": "2027-03-08",
   "earnings_estimated": true,
   "earnings_call": "2026-11-18",
-  "eps_estimate": null,
+  "eps_estimate": 5.66,
   "analysts": {
     "strong_buy": 0,
     "buy": 1,
@@ -19,8 +19,8 @@
     "strong_sell": 1,
     "total": 4
   },
-  "target_mean": 29.3,
-  "target_high": 36,
+  "target_mean": 30.05,
+  "target_high": 39,
   "target_low": 20,
   "target_analysts": 4,
   "statements": [
@@ -72,10 +72,10 @@
     }
   ],
   "growth": {
-    "q0": null,
-    "q1": null,
-    "y0": 1.5635,
-    "y1": -0.17889999
+    "q0": 14.5862,
+    "q1": 5.4588,
+    "y0": 2.5092,
+    "y1": -0.22559999
   },
   "ratings": [
     {
@@ -223,17 +223,17 @@
   ],
   "insider_net": {
     "period": "6m",
-    "buys": 16,
-    "sells": 19,
-    "bought": 320011,
-    "sold": 165551,
+    "buys": 17,
+    "sells": 20,
+    "bought": 330011,
+    "sold": 174810,
     "net_pct": 9.1
   },
   "extras": {
     "beta": 1.18,
-    "enterprise_value": 6721914880,
-    "ev_ebitda": 5.794,
-    "ev_revenue": 0.912,
+    "enterprise_value": 6811131904,
+    "ev_ebitda": 5.871,
+    "ev_revenue": 0.924,
     "float_shares": 115205689,
     "short_shares": 2518431,
     "short_pct_float": 2.12,
@@ -267,6 +267,24 @@
   ],
   "insiders": [
     {
+      "name": "METANES ABDALLAH",
+      "role": "Officer",
+      "kind": "sell",
+      "text": "Sale at price 31.00 per share.",
+      "value": 287035,
+      "shares": 9259,
+      "date": "2026-12-04"
+    },
+    {
+      "name": "METANES ABDALLAH",
+      "role": "Officer",
+      "kind": "other",
+      "text": "Conversion of Exercise of derivative security at price 31.27 per share.",
+      "value": 312700,
+      "shares": 10000,
+      "date": "2026-12-04"
+    },
+    {
       "name": "ELIMELECH ARIK",
       "role": "Officer",
       "kind": "sell",
@@ -274,15 +292,6 @@
       "value": 12896,
       "shares": 416,
       "date": "2026-11-27"
-    },
-    {
-      "name": "METANES ABDALLAH",
-      "role": "Officer",
-      "kind": "other",
-      "text": "Conversion of Exercise of derivative security at price 30.49 per share.",
-      "value": 207759,
-      "shares": 6814,
-      "date": "2026-11-24"
     },
     {
       "name": "DOTAN SAAR",
@@ -303,40 +312,13 @@
       "date": "2026-11-24"
     },
     {
-      "name": "SEROUSSI YAIR",
-      "role": "Director",
-      "kind": "other",
-      "text": "Conversion of Exercise of derivative security at price 29.94 per share.",
-      "value": 402962,
-      "shares": 13459,
-      "date": "2026-11-23"
-    },
-    {
-      "name": "KALINSKI HANI",
+      "name": "METANES ABDALLAH",
       "role": "Officer",
       "kind": "other",
-      "text": "Conversion of Exercise of derivative security at price 29.94 per share.",
-      "value": 906673,
-      "shares": 30283,
-      "date": "2026-11-23"
-    },
-    {
-      "name": "EPSTEIN NIR",
-      "role": "Director",
-      "kind": "other",
-      "text": "Conversion of Exercise of derivative security at price 29.94 per share.",
-      "value": 402962,
-      "shares": 13459,
-      "date": "2026-11-23"
-    },
-    {
-      "name": "SHAUL WILLIAM",
-      "role": "Director",
-      "kind": "other",
-      "text": "Conversion of Exercise of derivative security at price 29.94 per share.",
-      "value": 402962,
-      "shares": 13459,
-      "date": "2026-11-23"
+      "text": "Conversion of Exercise of derivative security at price 30.49 per share.",
+      "value": 207759,
+      "shares": 6814,
+      "date": "2026-11-24"
     },
     {
       "name": "SEROUSSI YAIR",
@@ -354,6 +336,24 @@
       "text": "Sale at price 30.00 per share.",
       "value": 326010,
       "shares": 10867,
+      "date": "2026-11-23"
+    },
+    {
+      "name": "EPSTEIN NIR",
+      "role": "Director",
+      "kind": "sell",
+      "text": "Sale at price 30.00 per share.",
+      "value": 67050,
+      "shares": 2235,
+      "date": "2026-11-23"
+    },
+    {
+      "name": "SHAUL WILLIAM",
+      "role": "Director",
+      "kind": "sell",
+      "text": "Sale at price 29.84 per share.",
+      "value": 66692,
+      "shares": 2235,
       "date": "2026-11-23"
     }
   ],

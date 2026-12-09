@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:28:31.692Z",
+  "updated_at": "2026-12-09T02:09:37.781Z",
   "source": "Yahoo Finance",
   "symbol": "BRZE",
   "summary": "Braze, Inc. operates a customer engagement platform that provides interactions between consumers and brands worldwide. It offers Braze software development kits that automatically manage data ingestion and deliver mobile and web notifications, in-application/in-browser interstitial messages, and content cards; REST API to import or export data or to trigger workflows between Braze and brands' existing technology stacks; Partner Data Integrations, that allow brands to sync user cohorts from partners; Data Transformation, in which brands can programmatically sync and transform user data; Braze Cloud Data Ingestion that offers direct connections to cloud services and data warehouses, marketing, product, and growth teams; Braze Currents to stream data in real time; and Snowflake Data Sharing to track and store data. It also provides segmentation that define reusable segments of consumers based upon attributes, events, or predictive propensity scores; segment insights, which allows customers to analyze how segments are performing relative to each other across a set of pre-selected key performance indicators; and predictive suite that allows customers to identify groups of consumers that are of critical business value. In addition, the company offers Canvas, an orchestration tool; campaigns, which allows customers; event and API triggering; marketing pressure management; and reporting and analytics, as well as content generation and quality assurance platform, content management, catalogs, templating language, connected content, and intelligent timing and channel products. Further, it provides decisioning studio; agent console; liquid assistant and AI copywriter; personalized variant; AI item recommendations; and MCP Servers. The company was formerly known as Appboy, Inc. and changed its name to Braze, Inc. in November 2017. Braze, Inc. was incorporated in 2011 and is headquartered in New York, New York.",
@@ -9,8 +9,8 @@
   "ceo": "Mr. William  Magnuson",
   "next_earnings": "2026-12-08",
   "earnings_estimated": false,
-  "earnings_call": "2026-09-08",
-  "eps_estimate": 0.14004,
+  "earnings_call": null,
+  "eps_estimate": 0.21503,
   "analysts": {
     "strong_buy": 0,
     "buy": 0,
@@ -51,11 +51,6 @@
   ],
   "quarterly": [
     {
-      "q": "3Q2025",
-      "revenue": 190842000,
-      "earnings": -35998000
-    },
-    {
       "q": "4Q2025",
       "revenue": 205170000,
       "earnings": -31604000
@@ -69,13 +64,18 @@
       "q": "2Q2026",
       "revenue": 227230000,
       "earnings": -18853000
+    },
+    {
+      "q": "3Q2026",
+      "revenue": 236726000,
+      "earnings": -27262000
     }
   ],
   "growth": {
-    "q0": 1.334,
-    "q1": 1.1503,
-    "y0": 0.6908,
-    "y1": 0.52830005
+    "q0": 1.1503,
+    "q1": 0.8856,
+    "y0": 0.7895,
+    "y1": 0.447
   },
   "ratings": [
     {
@@ -231,9 +231,9 @@
   },
   "extras": {
     "beta": 0.76,
-    "enterprise_value": 4981605376,
-    "ev_ebitda": -57.793,
-    "ev_revenue": 5.971,
+    "enterprise_value": 4986148864,
+    "ev_ebitda": -57.846,
+    "ev_revenue": 5.977,
     "float_shares": 95768710,
     "short_shares": 7567973,
     "short_pct_float": 7.45,
@@ -246,12 +246,6 @@
   "payout_ratio": null,
   "inst_count": 380,
   "eps_history": [
-    {
-      "quarter": "2025-10-31",
-      "estimate": 0.06566,
-      "actual": 0.06,
-      "surprise_pct": -8.62
-    },
     {
       "quarter": "2026-01-31",
       "estimate": 0.13785,
@@ -269,6 +263,12 @@
       "estimate": 0.15548,
       "actual": 0.19,
       "surprise_pct": 22.2
+    },
+    {
+      "quarter": "2026-10-31",
+      "estimate": 0.14154,
+      "actual": 0.17,
+      "surprise_pct": 20.11
     }
   ],
   "insiders": [
@@ -309,6 +309,15 @@
       "date": "2026-11-17"
     },
     {
+      "name": "HYMAN JONATHAN M",
+      "role": "Chief Technology Officer",
+      "kind": "sell",
+      "text": "Sale at price 46.64 per share.",
+      "value": 746566,
+      "shares": 16007,
+      "date": "2026-11-17"
+    },
+    {
       "name": "MAGNUSON WILLIAM",
       "role": "Chief Executive Officer",
       "kind": "sell",
@@ -324,15 +333,6 @@
       "text": "Sale at price 46.64 per share.",
       "value": 100323,
       "shares": 2151,
-      "date": "2026-11-17"
-    },
-    {
-      "name": "HYMAN JONATHAN M",
-      "role": "Chief Technology Officer",
-      "kind": "sell",
-      "text": "Sale at price 46.64 per share.",
-      "value": 746566,
-      "shares": 16007,
       "date": "2026-11-17"
     },
     {
